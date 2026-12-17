@@ -1,0 +1,79 @@
+name: Publication audit
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  publication:
+    if: github.head_ref == 'launch/l5-publication-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Verify actual license files and raw build budgets
+        run: |
+          node --test scripts/publication-notices.test.mjs
+          npm run build
+          node scripts/publication-notices.mjs --report
+          node --input-type=module -e 'import {fingerprintDirectory} from "./scripts/release-provenance.mjs"; import {writeFileSync} from "node:fs"; const p=await fingerprintDirectory("dist"); const bytes=p.files.reduce((n,f)=>n+f.bytes,0); const jsBytes=p.files.filter(f=>f.path.endsWith(".js")).reduce((n,f)=>n+f.bytes,0); writeFileSync("test-results/publication/build-manifest.json",JSON.stringify({...p,bytes,jsBytes},null,2)+"\n"); console.log(JSON.stringify({bytes,jsBytes,fingerprint:p.fingerprint})); if(bytes>1239605||jsBytes>1237166)process.exitCode=1;'
+      - name: Production SBOM and current dependency advisories
+        if: always()
+        run: |
+          mkdir -p test-results/publication
+          npm sbom --package-lock-only --omit=dev --sbom-format=cyclonedx > test-results/publication/production-sbom.json
+          set +e
+          npm audit --json --audit-level=high > test-results/publication/npm-audit.json
+          full=$?
+          npm audit --omit=dev --json --audit-level=high > test-results/publication/npm-audit-production.json
+          prod=$?
+          set -e
+          node -e 'for(const p of ["npm-audit","npm-audit-production"]){const a=require("./test-results/publication/"+p+".json");if(!a.metadata?.vulnerabilities)process.exit(1);console.log(p,JSON.stringify(a.metadata.vulnerabilities));}'
+          test "$full" -eq 0 && test "$prod" -eq 0
+      - name: Reachable history privacy inventory
+        if: always()
+        run: node scripts/publication-history.mjs
+      - name: Redacted Gitleaks checkout and history scan
+        if: always()
+        env:
+          GOBIN: ${{ runner.temp }}/gitleaks-bin
+          GOSUMDB: sum.golang.org
+        run: |
+          go install github.com/zricethezav/gitleaks/v8@v8.24.3
+          mkdir -p test-results/publication "$RUNNER_TEMP/arena-tree"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/arena-tree"
+          tool="$GOBIN/gitleaks"
+          "$tool" version
+          set +e
+          "$tool" git --redact=100 --no-banner --log-opts="--all HEAD" --report-format json --report-path "$RUNNER_TEMP/history-secrets.json" . > "$RUNNER_TEMP/history-scan.log" 2>&1
+          history=$?
+          "$tool" dir --redact=100 --no-banner --report-format json --report-path "$RUNNER_TEMP/tree-secrets.json" "$RUNNER_TEMP/arena-tree" > "$RUNNER_TEMP/tree-scan.log" 2>&1
+          tree=$?
+          set -e
+          node -e 'const fs=require("fs"),path=require("path");const count=n=>{try{return JSON.parse(fs.readFileSync(path.join(process.env.RUNNER_TEMP,n+"-secrets.json"),"utf8"))?.length??0}catch{return null}};const r={version:"8.24.3",historyExit:Number(process.argv[1]),treeExit:Number(process.argv[2]),historyFindings:count("history"),treeFindings:count("tree"),scope:"fetched refs and current tracked tree; no raw secret report retained"};fs.writeFileSync("test-results/publication/secret-scan-summary.json",JSON.stringify(r,null,2)+"\n");console.log(JSON.stringify(r));' "$history" "$tree"
+          test "$history" -eq 0 && test "$tree" -eq 0
+      - name: Focused browser security and privacy smoke
+        if: always()
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.2
+          npx playwright install --with-deps chromium
+          node scripts/publication-browser-smoke.mjs
+      - name: Preserve safe publication evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: l5-publication-audit
+          path: |
+            test-results/publication/*.json
+            dist/third-party-notices.txt
+            dist/privacy.txt
+          retention-days: 7
+          if-no-files-found: warn

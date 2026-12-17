@@ -1,0 +1,1789 @@
+{
+  "schemaVersion": 2,
+  "runId": "db45bdee-8512-4063-b70b-afa18c0b69c8",
+  "date": "2026-12-14T03:57:14.916Z",
+  "node": "v24.15.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "url": "http://127.0.0.1:55158/fde-nexus-arena/",
+  "selected": [
+    "chromium:journey",
+    "chromium:storage",
+    "chromium:mobile",
+    "chromium:accessibility",
+    "chromium:native",
+    "chromium:graphics",
+    "firefox:journey",
+    "firefox:storage",
+    "firefox:mobile",
+    "firefox:accessibility",
+    "firefox:native",
+    "webkit:journey",
+    "webkit:storage",
+    "webkit:mobile",
+    "webkit:accessibility",
+    "webkit:native"
+  ],
+  "required": [
+    "chromium:journey",
+    "chromium:storage",
+    "chromium:mobile",
+    "chromium:accessibility",
+    "chromium:native",
+    "chromium:graphics",
+    "firefox:journey",
+    "firefox:storage",
+    "firefox:mobile",
+    "firefox:accessibility",
+    "firefox:native",
+    "webkit:journey",
+    "webkit:storage",
+    "webkit:mobile",
+    "webkit:accessibility",
+    "webkit:native"
+  ],
+  "tooling": {
+    "playwright": "1.58.2",
+    "axeCore": "4.10.3"
+  },
+  "provenance": {
+    "commit": "b9d9ca7836fac9ba4426ed1a3f39408fdf05806f",
+    "tree": "51c801e70398251478f6015b4852e8636ecfb9ad",
+    "lockHash": "b8fa9200ca1fbb262c7afc43cdf752c4efb0aef6a6a80bddd7de1cccb6cd0a41",
+    "fingerprint": "8ad1035738fd524379c6d3ca94f7e082ca9b92292f9eab8ab5b9f502a2e4695a",
+    "files": [
+      {
+        "path": "assets/campus-scene-V_8_F7iL.js",
+        "bytes": 17972,
+        "sha256": "506c92b718fda206db91020012cee6bfd0dcbd92bd93ac00629c2720343b69e1"
+      },
+      {
+        "path": "assets/engine-_Xqm_hVZ.js",
+        "bytes": 1451,
+        "sha256": "91453d9c7868df5b8c00d51d7e8fe3690150232492248fbaf9dbdbb1bce91977"
+      },
+      {
+        "path": "assets/index-BqFfiI8n.css",
+        "bytes": 1755,
+        "sha256": "722f5c848f4fafed6b4ea293825aab54c610240849f91c9a2e80160397784f38"
+      },
+      {
+        "path": "assets/index-Dg2FL3IU.js",
+        "bytes": 275618,
+        "sha256": "4fd7ab32578b803fbfa251af34e141bf615ab3eb52d99cf719c41104567b6a76"
+      },
+      {
+        "path": "assets/renderer-BlVnIveJ.js",
+        "bytes": 611207,
+        "sha256": "25c94e6da7262420335c3d4c99152165311f082f9a62aa9f4e65a5853437e5ee"
+      },
+      {
+        "path": "assets/three.core-CobROrEr.js",
+        "bytes": 222005,
+        "sha256": "57fb7e0df8b1a6e590deb2f7e951bdb65b6053e32deba9cbd331dac61986285a"
+      },
+      {
+        "path": "index.html",
+        "bytes": 544,
+        "sha256": "bcc2dad46461efb7971fe54457f484708028e52f1d81a0668e53fc6fa934d700"
+      }
+    ],
+    "verified": true,
+    "finalCommit": "b9d9ca7836fac9ba4426ed1a3f39408fdf05806f",
+    "finalTree": "51c801e70398251478f6015b4852e8636ecfb9ad",
+    "finalFingerprint": "8ad1035738fd524379c6d3ca94f7e082ca9b92292f9eab8ab5b9f502a2e4695a"
+  },
+  "results": [
+    {
+      "id": "chromium:journey",
+      "status": "pass",
+      "evidence": {
+        "levels": 37,
+        "checks": 66,
+        "ranks": [
+          "Recruit",
+          "Field Associate",
+          "Deployed Engineer",
+          "Field Lead",
+          "Field CTO"
+        ],
+        "maximumXp": 1585,
+        "replays": 3,
+        "fixtureProgress": false
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 37656
+    },
+    {
+      "id": "chromium:storage",
+      "status": "pass",
+      "evidence": {
+        "reload": true,
+        "corruptBackup": true,
+        "storageDenied": true,
+        "quotaFailure": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 3823
+    },
+    {
+      "id": "chromium:mobile",
+      "status": "pass",
+      "evidence": {
+        "viewports": [
+          "390x844",
+          "844x390",
+          "320x568"
+        ],
+        "touch": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 1284
+    },
+    {
+      "id": "chromium:accessibility",
+      "status": "pass",
+      "evidence": {
+        "scans": [
+          {
+            "name": "welcome",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "map-system",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-light",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "question-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "wrong-answer-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "correct-answer-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "completed-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      "h3"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".big-stars > .stars[aria-hidden=\"true\"]"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".big-stars > .stars[aria-hidden=\"true\"] > .off"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".done > p:nth-child(3)"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".off"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-light-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".off"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "controlContrast": [
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(61, 44, 107)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none",
+            "ratio": 11.857706438357726
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(45, 36, 88)",
+            "image": "none",
+            "ratio": 11.515675665399352
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".done h3",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 7.737592409518014,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".done h3",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 5.555460293031415,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 7.737592409518014,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 5.555460293031415,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars .off",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 7.737592409518014,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars .off",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 5.555460293031415,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".done > p:nth-child(3)",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 9.08962132419416,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".done > p:nth-child(3)",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 6.526194153511612,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".lvl.cleared .num",
+            "fg": "rgb(99, 50, 0)",
+            "bg": "rgb(255, 204, 85)",
+            "image": "none",
+            "ratio": 7.056839630642981
+          },
+          {
+            "selector": ".lvl.cleared .stars",
+            "state": "dark",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(45, 36, 88)",
+            "shape": "★☆☆",
+            "decorative": "true",
+            "label": "Level 1: What a Forward Deployed Engineer actually does. Cleared with 1 of 3 stars",
+            "off": "rgb(255, 210, 122)",
+            "ratio": 9.802785115139525
+          },
+          {
+            "selector": ".lvl.cleared .stars .off",
+            "state": "dark",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(45, 36, 88)",
+            "ratio": 9.802785115139525
+          },
+          {
+            "selector": ".lvl.cleared .stars",
+            "state": "light",
+            "fg": "rgb(139, 73, 0)",
+            "bg": "rgb(255, 255, 255)",
+            "shape": "★☆☆",
+            "decorative": "true",
+            "label": "Level 1: What a Forward Deployed Engineer actually does. Cleared with 1 of 3 stars",
+            "off": "rgb(139, 73, 0)",
+            "ratio": 6.883415777457035
+          },
+          {
+            "selector": ".lvl.cleared .stars .off",
+            "state": "light",
+            "fg": "rgb(139, 73, 0)",
+            "bg": "rgb(255, 255, 255)",
+            "ratio": 6.883415777457035
+          }
+        ],
+        "keyboardStates": [
+          {
+            "name": "light-intro",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 11.39723045794774
+          },
+          {
+            "name": "dark-intro",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-question",
+            "controls": 6,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 240,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-wrong-answer",
+            "controls": 5,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 200,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-correct-answer",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-completed",
+            "controls": 4,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 160,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-table",
+            "controls": 4,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 160,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 11.515675665399352
+          }
+        ],
+        "motion": [
+          {
+            "name": "os-reduced-welcome",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          },
+          {
+            "name": "os-normal-map",
+            "reduced": false,
+            "animation": "pop",
+            "avatar": "bob",
+            "transition": "0.08s, 0.08s"
+          },
+          {
+            "name": "user-reduced-map",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          },
+          {
+            "name": "user-normal-map",
+            "reduced": false,
+            "animation": "pop",
+            "avatar": "bob",
+            "transition": "0.08s, 0.08s"
+          },
+          {
+            "name": "os-reduced-map",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          }
+        ],
+        "zoom": [
+          {
+            "name": "light-lesson",
+            "viewport": [
+              720,
+              450
+            ],
+            "proxyOnly": true,
+            "logHeight": 241,
+            "controlsBottom": 417,
+            "viewportHeight": 450
+          },
+          {
+            "name": "dark-lesson",
+            "viewport": [
+              720,
+              450
+            ],
+            "proxyOnly": true,
+            "logHeight": 241,
+            "controlsBottom": 417,
+            "viewportHeight": 450
+          }
+        ],
+        "keyboardOnboarding": true,
+        "focusRestoration": true,
+        "manualScreenReader": "PENDING",
+        "actualBrowserZoom200": "PENDING",
+        "violations": 0,
+        "incomplete": 8,
+        "pass": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 4639
+    },
+    {
+      "id": "chromium:native",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGL 2",
+        "productionSubdirectory": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 6863
+    },
+    {
+      "id": "chromium:graphics",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGL 2",
+        "realBuildingPick": true,
+        "realLevelPick": true,
+        "cameraZoom": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 7535
+    },
+    {
+      "id": "firefox:journey",
+      "status": "pass",
+      "evidence": {
+        "levels": 37,
+        "checks": 66,
+        "ranks": [
+          "Recruit",
+          "Field Associate",
+          "Deployed Engineer",
+          "Field Lead",
+          "Field CTO"
+        ],
+        "maximumXp": 1585,
+        "replays": 3,
+        "fixtureProgress": false
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 28074
+    },
+    {
+      "id": "firefox:storage",
+      "status": "pass",
+      "evidence": {
+        "reload": true,
+        "corruptBackup": true,
+        "storageDenied": true,
+        "quotaFailure": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 5234
+    },
+    {
+      "id": "firefox:mobile",
+      "status": "pass",
+      "evidence": {
+        "viewports": [
+          "390x844",
+          "844x390",
+          "320x568"
+        ],
+        "touch": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 2068
+    },
+    {
+      "id": "firefox:accessibility",
+      "status": "pass",
+      "evidence": {
+        "scans": [
+          {
+            "name": "welcome",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "map-system",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-light",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "question-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "wrong-answer-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "correct-answer-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "completed-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      "h3"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".big-stars > .stars[aria-hidden=\"true\"]"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".big-stars > .stars[aria-hidden=\"true\"] > .off"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".done > p:nth-child(3)"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".off"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-light-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".off"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "controlContrast": [
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(61, 44, 107)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none",
+            "ratio": 11.857706438357726
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(45, 36, 88)",
+            "image": "none",
+            "ratio": 11.515675665399352
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".done h3",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 7.737592409518014,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".done h3",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 5.555460293031415,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 7.737592409518014,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 5.555460293031415,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars .off",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 7.737592409518014,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars .off",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 5.555460293031415,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".done > p:nth-child(3)",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 9.08962132419416,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".done > p:nth-child(3)",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 6.526194153511612,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".lvl.cleared .num",
+            "fg": "rgb(99, 50, 0)",
+            "bg": "rgb(255, 204, 85)",
+            "image": "none",
+            "ratio": 7.056839630642981
+          },
+          {
+            "selector": ".lvl.cleared .stars",
+            "state": "dark",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(45, 36, 88)",
+            "shape": "★☆☆",
+            "decorative": "true",
+            "label": "Level 1: What a Forward Deployed Engineer actually does. Cleared with 1 of 3 stars",
+            "off": "rgb(255, 210, 122)",
+            "ratio": 9.802785115139525
+          },
+          {
+            "selector": ".lvl.cleared .stars .off",
+            "state": "dark",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(45, 36, 88)",
+            "ratio": 9.802785115139525
+          },
+          {
+            "selector": ".lvl.cleared .stars",
+            "state": "light",
+            "fg": "rgb(139, 73, 0)",
+            "bg": "rgb(255, 255, 255)",
+            "shape": "★☆☆",
+            "decorative": "true",
+            "label": "Level 1: What a Forward Deployed Engineer actually does. Cleared with 1 of 3 stars",
+            "off": "rgb(139, 73, 0)",
+            "ratio": 6.883415777457035
+          },
+          {
+            "selector": ".lvl.cleared .stars .off",
+            "state": "light",
+            "fg": "rgb(139, 73, 0)",
+            "bg": "rgb(255, 255, 255)",
+            "ratio": 6.883415777457035
+          }
+        ],
+        "keyboardStates": [
+          {
+            "name": "light-intro",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 11.39723045794774
+          },
+          {
+            "name": "dark-intro",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-question",
+            "controls": 6,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 240,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-wrong-answer",
+            "controls": 5,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 200,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-correct-answer",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-completed",
+            "controls": 4,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 160,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-table",
+            "controls": 4,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 160,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 11.515675665399352
+          }
+        ],
+        "motion": [
+          {
+            "name": "os-reduced-welcome",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          },
+          {
+            "name": "os-normal-map",
+            "reduced": false,
+            "animation": "pop",
+            "avatar": "bob",
+            "transition": "0.08s, 0.08s"
+          },
+          {
+            "name": "user-reduced-map",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          },
+          {
+            "name": "user-normal-map",
+            "reduced": false,
+            "animation": "pop",
+            "avatar": "bob",
+            "transition": "0.08s, 0.08s"
+          },
+          {
+            "name": "os-reduced-map",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          }
+        ],
+        "zoom": [
+          {
+            "name": "light-lesson",
+            "viewport": [
+              720,
+              450
+            ],
+            "proxyOnly": true,
+            "logHeight": 239,
+            "controlsBottom": 417,
+            "viewportHeight": 450
+          },
+          {
+            "name": "dark-lesson",
+            "viewport": [
+              720,
+              450
+            ],
+            "proxyOnly": true,
+            "logHeight": 239,
+            "controlsBottom": 417,
+            "viewportHeight": 450
+          }
+        ],
+        "keyboardOnboarding": true,
+        "focusRestoration": true,
+        "manualScreenReader": "PENDING",
+        "actualBrowserZoom200": "PENDING",
+        "violations": 0,
+        "incomplete": 8,
+        "pass": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 3475
+    },
+    {
+      "id": "firefox:native",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGPU",
+        "productionSubdirectory": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 1645
+    },
+    {
+      "id": "webkit:journey",
+      "status": "pass",
+      "evidence": {
+        "levels": 37,
+        "checks": 66,
+        "ranks": [
+          "Recruit",
+          "Field Associate",
+          "Deployed Engineer",
+          "Field Lead",
+          "Field CTO"
+        ],
+        "maximumXp": 1585,
+        "replays": 3,
+        "fixtureProgress": false
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 16994
+    },
+    {
+      "id": "webkit:storage",
+      "status": "pass",
+      "evidence": {
+        "reload": true,
+        "corruptBackup": true,
+        "storageDenied": true,
+        "quotaFailure": true
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 3003
+    },
+    {
+      "id": "webkit:mobile",
+      "status": "pass",
+      "evidence": {
+        "viewports": [
+          "390x844",
+          "844x390",
+          "320x568"
+        ],
+        "touch": true
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 1022
+    },
+    {
+      "id": "webkit:accessibility",
+      "status": "pass",
+      "evidence": {
+        "scans": [
+          {
+            "name": "welcome",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "map-system",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-light",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "question-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "wrong-answer-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "correct-answer-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "completed-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      "h3"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".big-stars > .stars[aria-hidden=\"true\"]"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".big-stars > .stars[aria-hidden=\"true\"] > .off"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".done > p:nth-child(3)"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".off"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-light-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".off"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "controlContrast": [
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(61, 44, 107)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none",
+            "ratio": 11.857706438357726
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(45, 36, 88)",
+            "image": "none",
+            "ratio": 11.515675665399352
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".done h3",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 7.737592409518014,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".done h3",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 5.555460293031415,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 7.737592409518014,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 5.555460293031415,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars .off",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 7.737592409518014,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".big-stars .stars .off",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 5.555460293031415,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".done > p:nth-child(3)",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(74, 58, 20)",
+            "ratio": 9.08962132419416,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".done > p:nth-child(3)",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(106, 76, 18)",
+            "ratio": 6.526194153511612,
+            "image": "linear-gradient(rgb(74, 58, 20), rgb(106, 76, 18))"
+          },
+          {
+            "selector": ".lvl.cleared .num",
+            "fg": "rgb(99, 50, 0)",
+            "bg": "rgb(255, 204, 85)",
+            "image": "none",
+            "ratio": 7.056839630642981
+          },
+          {
+            "selector": ".lvl.cleared .stars",
+            "state": "dark",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(45, 36, 88)",
+            "shape": "★☆☆",
+            "decorative": "true",
+            "label": "Level 1: What a Forward Deployed Engineer actually does. Cleared with 1 of 3 stars",
+            "off": "rgb(255, 210, 122)",
+            "ratio": 9.802785115139525
+          },
+          {
+            "selector": ".lvl.cleared .stars .off",
+            "state": "dark",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(45, 36, 88)",
+            "ratio": 9.802785115139525
+          },
+          {
+            "selector": ".lvl.cleared .stars",
+            "state": "light",
+            "fg": "rgb(139, 73, 0)",
+            "bg": "rgb(255, 255, 255)",
+            "shape": "★☆☆",
+            "decorative": "true",
+            "label": "Level 1: What a Forward Deployed Engineer actually does. Cleared with 1 of 3 stars",
+            "off": "rgb(139, 73, 0)",
+            "ratio": 6.883415777457035
+          },
+          {
+            "selector": ".lvl.cleared .stars .off",
+            "state": "light",
+            "fg": "rgb(139, 73, 0)",
+            "bg": "rgb(255, 255, 255)",
+            "ratio": 6.883415777457035
+          }
+        ],
+        "keyboardStates": [
+          {
+            "name": "light-intro",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0,
+            "uaHeuristicFalse": 0,
+            "minOutlineContrast": 11.39723045794774
+          },
+          {
+            "name": "dark-intro",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0,
+            "uaHeuristicFalse": 120,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-question",
+            "controls": 6,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 240,
+            "escapes": 0,
+            "uaHeuristicFalse": 240,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-wrong-answer",
+            "controls": 5,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 200,
+            "escapes": 0,
+            "uaHeuristicFalse": 200,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-correct-answer",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0,
+            "uaHeuristicFalse": 120,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-completed",
+            "controls": 4,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 160,
+            "escapes": 0,
+            "uaHeuristicFalse": 160,
+            "minOutlineContrast": 13.312736596482114
+          },
+          {
+            "name": "dark-table",
+            "controls": 4,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 160,
+            "escapes": 0,
+            "uaHeuristicFalse": 160,
+            "minOutlineContrast": 11.515675665399352
+          }
+        ],
+        "motion": [
+          {
+            "name": "os-reduced-welcome",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          },
+          {
+            "name": "os-normal-map",
+            "reduced": false,
+            "animation": "pop",
+            "avatar": "bob",
+            "transition": "0.08s, 0.08s"
+          },
+          {
+            "name": "user-reduced-map",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          },
+          {
+            "name": "user-normal-map",
+            "reduced": false,
+            "animation": "pop",
+            "avatar": "bob",
+            "transition": "0.08s, 0.08s"
+          },
+          {
+            "name": "os-reduced-map",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          }
+        ],
+        "zoom": [
+          {
+            "name": "light-lesson",
+            "viewport": [
+              720,
+              450
+            ],
+            "proxyOnly": true,
+            "logHeight": 242,
+            "controlsBottom": 417,
+            "viewportHeight": 450
+          },
+          {
+            "name": "dark-lesson",
+            "viewport": [
+              720,
+              450
+            ],
+            "proxyOnly": true,
+            "logHeight": 242,
+            "controlsBottom": 417,
+            "viewportHeight": 450
+          }
+        ],
+        "keyboardOnboarding": true,
+        "focusRestoration": true,
+        "manualScreenReader": "PENDING",
+        "actualBrowserZoom200": "PENDING",
+        "violations": 0,
+        "incomplete": 8,
+        "pass": true
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 2737
+    },
+    {
+      "id": "webkit:native",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGL 2",
+        "productionSubdirectory": true
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 2405
+    }
+  ],
+  "setupErrors": [],
+  "state": "complete",
+  "verdict": {
+    "status": "PASS",
+    "missing": [],
+    "failed": [],
+    "issues": []
+  }
+}

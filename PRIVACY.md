@@ -1,0 +1,7 @@
+# FDE Nexus Arena — Privacy notice (publication candidate)
+
+Arena is a static, single-player learning game. The reviewed app has no account system, application backend, advertising or analytics integration. The game asks for a nickname, background and target company; your browser stores these, level scores, progress and theme/motion settings in localStorage. Use a nickname, not sensitive information or customer data. Saves are not encrypted, synced or verified by a server; scripts on the same browser origin or others using the same browser profile may be able to read them.
+
+Use Settings → Start over to reset the active journey (preferences remain). An unreadable-save backup may remain. To remove both, clear the site's local storage keys `fde-arena:journey` and `fde-arena:journey:corrupt` in browser developer tools, or clear site data (which may affect other apps on the same origin). Storage restrictions, private browsing and clearing site data can prevent saving or lose progress. No recovery service is provided.
+
+The hosting provider can process ordinary web request data such as IP address and browser information. Its privacy terms apply. If hosted on GitHub Pages, see https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement. External links are subject to destination policies. Contact the maintainer privately via repository contact options. Never put customer data or credentials in public reports. Reassess before adding any telemetry or network service.

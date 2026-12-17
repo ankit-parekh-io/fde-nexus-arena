@@ -1,0 +1,141 @@
+name: CI
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    # Pin an OS supported by the pinned Playwright browser runner.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: arena
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: AnkitParekh007/fde-nexus
+          ref: 3eb9c1983df520e214ed17fd492965466ed05623
+          path: learning
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: arena/package-lock.json
+      - run: npm ci
+        working-directory: arena
+      - name: Content pack matches the learning repo
+        run: npm run content:check
+        working-directory: arena
+        env:
+          FDE_LEARNING_DIR: ${{ github.workspace }}/learning
+      - run: npm test
+        working-directory: arena
+      - run: npm run build
+        working-directory: arena
+      - name: Install pinned browser smoke-test runner
+        run: npm install --no-save --package-lock=false playwright@1.58.2
+        working-directory: arena
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+        working-directory: arena
+      - name: Playtest smoke checks
+        run: node scripts/playtest-smoke.mjs
+        working-directory: arena
+      # Bounded execution for the L3.3 review branch only; no deployment.
+      - name: Install persistence test tooling
+        if: github.event_name == 'pull_request' && github.head_ref == 'launch/l3-3-persistence-execution'
+        run: npm install --no-save --package-lock=false playwright@1.58.2 axe-core@4.10.3
+        working-directory: arena
+      - name: Install remaining persistence browsers
+        if: github.event_name == 'pull_request' && github.head_ref == 'launch/l3-3-persistence-execution'
+        run: npx playwright install --with-deps firefox webkit
+        working-directory: arena
+      - name: Full three-browser persistence execution
+        if: github.event_name == 'pull_request' && github.head_ref == 'launch/l3-3-persistence-execution'
+        timeout-minutes: 20
+        run: |
+          set +e
+          node scripts/release-regression.mjs --persistence
+          result=$?
+          if [ -f test-results/persistence/report.json ]; then
+            cat test-results/persistence/report.json
+          fi
+          exit "$result"
+        working-directory: arena
+      - name: Preserve persistence report
+        if: always() && github.event_name == 'pull_request' && github.head_ref == 'launch/l3-3-persistence-execution'
+        uses: actions/upload-artifact@v4
+        with:
+          name: l3-3-persistence-report
+          path: arena/test-results/persistence/*.json
+          if-no-files-found: warn
+          retention-days: 7
+      # Single branch-scoped integrated review, no automatic publication.
+      - name: Integrated model and performance contract regressions
+        if: github.event_name == 'pull_request' && github.head_ref == 'launch/l3-4-integrated-acceptance'
+        run: |
+          npm run test:release:model
+          npm run test:performance
+          node --test scripts/integrated-acceptance.test.mjs
+        working-directory: arena
+      - name: Install integrated browser tooling
+        if: github.event_name == 'pull_request' && github.head_ref == 'launch/l3-4-integrated-acceptance'
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.2 axe-core@4.10.3
+          npx playwright install --with-deps firefox webkit
+        working-directory: arena
+      - name: Full integrated release matrix and build budget
+        if: github.event_name == 'pull_request' && github.head_ref == 'launch/l3-4-integrated-acceptance'
+        timeout-minutes: 20
+        run: |
+          set +e
+          node scripts/release-regression.mjs
+          result=$?
+          if [ -f test-results/release-regression/report.json ]; then
+            cat test-results/release-regression/report.json
+          fi
+          if [ "$result" -ne 0 ]; then exit "$result"; fi
+          node scripts/integrated-acceptance.mjs
+        working-directory: arena
+      - name: Preserve integrated acceptance evidence
+        if: always() && github.event_name == 'pull_request' && github.head_ref == 'launch/l3-4-integrated-acceptance'
+        uses: actions/upload-artifact@v4
+        with:
+          name: l3-4-integrated-report
+          path: arena/test-results/release-regression/*.json
+          if-no-files-found: warn
+          retention-days: 7
+      # L4 candidate only: full regression after curriculum change.
+      - name: Install final learning review tooling
+        if: github.event_name == 'pull_request' && github.head_ref == 'launch/l4-final-learning-quality'
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.2 axe-core@4.10.3
+          npx playwright install --with-deps firefox webkit
+        working-directory: arena
+      - name: Final learning full browser journey and accessibility
+        if: github.event_name == 'pull_request' && github.head_ref == 'launch/l4-final-learning-quality'
+        timeout-minutes: 20
+        run: |
+          set +e
+          node scripts/release-regression.mjs
+          result=$?
+          if [ -f test-results/release-regression/report.json ]; then
+            cat test-results/release-regression/report.json
+          fi
+          exit "$result"
+        working-directory: arena
+      - name: Preserve final learning report
+        if: always() && github.event_name == 'pull_request' && github.head_ref == 'launch/l4-final-learning-quality'
+        uses: actions/upload-artifact@v4
+        with:
+          name: l4-final-learning-report
+          path: arena/test-results/release-regression/*.json
+          if-no-files-found: warn
+          retention-days: 7

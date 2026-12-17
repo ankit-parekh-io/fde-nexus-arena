@@ -1,0 +1,24 @@
+{
+  "repository": "AnkitParekh007/fde-nexus-arena",
+  "description": "Interactive 3D browser game for learning Forward Deployed Engineering (FDE), applied AI, enterprise systems and customer-facing engineering.",
+  "topics": [
+    "forward-deployed-engineering",
+    "fde",
+    "gamified-learning",
+    "educational-game",
+    "browser-game",
+    "applied-ai",
+    "enterprise-ai",
+    "software-engineering",
+    "typescript",
+    "threejs",
+    "webgpu",
+    "lit",
+    "vite",
+    "learning-by-doing",
+    "developer-education"
+  ],
+  "defaultBranch": "main",
+  "requiredCheck": "check",
+  "publication": "HOLD"
+}

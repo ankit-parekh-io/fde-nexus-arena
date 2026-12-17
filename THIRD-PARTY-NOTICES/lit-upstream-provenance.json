@@ -1,0 +1,39 @@
+{
+  "sourceRepo": "https://github.com/lit/lit",
+  "sourceRef": "lit@3.3.3",
+  "sourceLicensePath": "LICENSE",
+  "sourceLicenseBlob": "be7a97b60d79f596f8394b52148f9bbb5da50323",
+  "license": "BSD-3-Clause",
+  "packages": {
+    "@lit-labs/ssr-dom-shim": {
+      "version": "1.6.0",
+      "integrity": "sha512-VHb0ALPMTlgKjM6yIxxoQNnpKyUKLD04VzeQdsiXkMqkvYlAHxq9glGLmgbb889/1GsohSOAjvQYoiBppXFqrQ==",
+      "sourcePackagePath": "packages/labs/ssr-dom-shim/package.json",
+      "sourcePackageBlob": "4e56fee1f2d343845989e4d3810963504063bf01"
+    },
+    "@lit/reactive-element": {
+      "version": "2.1.2",
+      "integrity": "sha512-pbCDiVMnne1lYUIaYNN5wrwQXDtHaYtg7YEFPeW+hws6U47WeFvISGUWekPGKWOP1ygrs0ef0o1VJMk1exos5A==",
+      "sourcePackagePath": "packages/reactive-element/package.json",
+      "sourcePackageBlob": "95961c3d23d9ccc965181540a49c2584daa6a9eb"
+    },
+    "lit": {
+      "version": "3.3.3",
+      "integrity": "sha512-fycuvZg/hkpozL00lm1pEJH5nN/lr9ZXd6mJI2HSN4+Bzc+LDNdEApJ6HFbPkdFNHLvOplIIuJvxkS4XUxqirw==",
+      "sourcePackagePath": "packages/lit/package.json",
+      "sourcePackageBlob": "47cfa007c80f5622af572bb9582e59a8ded7ce98"
+    },
+    "lit-element": {
+      "version": "4.2.2",
+      "integrity": "sha512-aFKhNToWxoyhkNDmWZwEva2SlQia+jfG0fjIWV//YeTaWrVnOxD89dPKfigCUspXFmjzOEUQpOkejH5Ly6sG0w==",
+      "sourcePackagePath": "packages/lit-element/package.json",
+      "sourcePackageBlob": "b91a7c0326cd266e80014be55ee02fdcc401050f"
+    },
+    "lit-html": {
+      "version": "3.3.3",
+      "integrity": "sha512-el8M6jK2o3RXBnrSHX3ZKrsN8zEV63pSExTO1wYJz7QndGYZ8353e2a5PPX+qHe2aGayfnchQmkAojaWAREOIA==",
+      "sourcePackagePath": "packages/lit-html/package.json",
+      "sourcePackageBlob": "290e3e31533230dc55e6409a0f0f997698b67a16"
+    }
+  }
+}

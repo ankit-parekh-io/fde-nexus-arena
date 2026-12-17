@@ -1,0 +1,1657 @@
+{
+  "version": 1,
+  "source": {
+    "repo": "AnkitParekh007/forward-deployed-engerring-learning",
+    "commit": "3eb9c1983df520e214ed17fd492965466ed05623"
+  },
+  "lifecycle": [
+    {
+      "id": "embed",
+      "num": "01",
+      "title": "Embed & discover",
+      "short": "Embed",
+      "tagline": "Sit with the people who do the work before you write a line of code.",
+      "deliverable": "Stakeholder map, workflow map and a list of every data source — including the undocumented ones.",
+      "trap": "Designing from the architecture diagram instead of watching how operators actually work.",
+      "metric": "You can name the sponsor, the operator in pain and the security gatekeeper."
+    },
+    {
+      "id": "decompose",
+      "num": "02",
+      "title": "Decompose the ambiguity",
+      "short": "Decompose",
+      "tagline": "Turn a vague executive ask into entities, data flows and a first shippable milestone.",
+      "deliverable": "Entity model, data inventory and a milestone small enough to ship in days.",
+      "trap": "Trying to model the whole enterprise before shipping anything.",
+      "metric": "A first milestone the sponsor agrees is worth shipping."
+    },
+    {
+      "id": "prototype",
+      "num": "03",
+      "title": "Prototype on real data",
+      "short": "Prototype",
+      "tagline": "Ship working software on the customer’s real data in days, not quarters.",
+      "deliverable": "A thin end-to-end slice that a real operator has used.",
+      "trap": "Polishing a demo on clean synthetic data that hides the messy edge cases.",
+      "metric": "A real user has done real work with it and told you what is wrong."
+    },
+    {
+      "id": "harden",
+      "num": "04",
+      "title": "Harden for their constraints",
+      "short": "Harden",
+      "tagline": "Make it survive SSO, private networks, restricted egress and a security review.",
+      "deliverable": "A deployment package with access control, audit logging, monitoring and a runbook.",
+      "trap": "Assuming outbound internet, admin rights or a cloud console will be available.",
+      "metric": "It passes the customer’s security review and runs without you watching it."
+    },
+    {
+      "id": "feedback",
+      "num": "05",
+      "title": "Feed the product",
+      "short": "Feed back",
+      "tagline": "Turn what you built for one customer into something the next customer gets for free.",
+      "deliverable": "Product feedback with evidence, or a reusable connector merged upstream.",
+      "trap": "Leaving a one-off fork that someone has to patch by hand forever.",
+      "metric": "The next similar deployment starts from the product, not from your fork."
+    }
+  ],
+  "pillars": [
+    {
+      "id": "software_engineering",
+      "name": "Software & Systems Velocity",
+      "description": "Reading unfamiliar code quickly, shipping working prototypes in hours, and debugging production services you did not write."
+    },
+    {
+      "id": "data_ai_infra",
+      "name": "Distributed Data & AI Stack",
+      "description": "SQL and query plans, messy-data ingestion at scale (Spark, DuckDB, lakehouse tables), streaming, and retrieval-based LLM systems with evaluations."
+    },
+    {
+      "id": "enterprise_security",
+      "name": "Enterprise Security & Infra",
+      "description": "Deploying into networks you do not control: restricted egress, SSO and access control, compliance reviews, and Linux-level troubleshooting."
+    },
+    {
+      "id": "decomp_problem_solving",
+      "name": "Problem Decomposition ('Decomp')",
+      "description": "Turning a vague business goal into users, entities, data sources, a first deliverable, and the trade-offs that come with it."
+    },
+    {
+      "id": "client_diplomacy",
+      "name": "Client Diplomacy & Stakeholder EQ",
+      "description": "Earning trust with skeptical engineers, presenting to executives, negotiating scope, and staying steady when a pilot goes wrong."
+    }
+  ],
+  "ranks": [
+    {
+      "name": "Recruit",
+      "min": 0
+    },
+    {
+      "name": "Field Associate",
+      "min": 300
+    },
+    {
+      "name": "Deployed Engineer",
+      "min": 900
+    },
+    {
+      "name": "Field Lead",
+      "min": 1800
+    },
+    {
+      "name": "Field CTO",
+      "min": 3000
+    }
+  ],
+  "xp": {
+    "task": 50,
+    "lesson": 25,
+    "practiced": 15,
+    "studied": 40,
+    "sim": 100,
+    "diagnostic": 100,
+    "criterion": 30,
+    "drill": 75,
+    "story": 40,
+    "resource": 10,
+    "check": 10
+  },
+  "meterStart": {
+    "trust": 70,
+    "integrity": 85,
+    "velocity": 80
+  },
+  "lessons": [
+    {
+      "id": "o1",
+      "slug": "what-is-an-fde",
+      "title": "What a Forward Deployed Engineer actually does",
+      "minutes": 6,
+      "summary": "The role in one sentence, where it came from, and the loop you will run on every deployment.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Forward Deployed Engineer (FDE) works closely with customer teams to design and ship software that improves a real operational outcome. The balance of discovery, engineering and deployment varies by company; some engagements start with a spec and others begin with ambiguity."
+        },
+        {
+          "type": "p",
+          "text": "Palantir helped popularize the FDE role. Enterprise data and AI companies use similar customer-embedded engineering models, but titles and hiring needs change; compare actual job descriptions."
+        },
+        {
+          "type": "callout",
+          "tone": "accent",
+          "title": "The one-line definition",
+          "text": "An FDE owns a customer outcome end to end: discover the real problem, build the software, deploy it inside the customer's constraints, and feed what you learned back into the product."
+        },
+        {
+          "type": "p",
+          "text": "A useful field-work loop is discovery, decomposition, prototyping, hardening and product feedback. Adapt the loop to the engagement rather than treating it as universal."
+        },
+        {
+          "type": "diagram",
+          "name": "lifecycle"
+        },
+        {
+          "type": "check",
+          "id": "o1-c1",
+          "question": "A customer's VP says: \"We need AI to fix our supply chain.\" Which first move fits the FDE loop?",
+          "options": [
+            "Start with a technical architecture workshop before shadowing operators.",
+            "Sit with the planners who deal with late shipments, learn their workflow and data, then propose a first milestone.",
+            "Select an AI use case from the VP's stated priority and validate it after the demo.",
+            "Ask for success metrics and defer operator discovery until implementation."
+          ],
+          "answer": 1,
+          "explain": "Embed, then decompose. You can't scope a useful milestone until you've seen the real workflow, the real data and who decides. Models and proposals come later, and FDEs rarely receive a spec."
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "slug": "fde-vs-other-roles",
+      "title": "FDE vs SWE vs Solutions Engineer vs Consultant",
+      "minutes": 5,
+      "summary": "Why the role is hybrid, and which muscles you already have depending on where you start.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "People enter FDE work from different backgrounds. The comparison below describes common emphases, not universal distinctions between roles."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Product SWE",
+            "Solutions Eng / SA",
+            "Consultant",
+            "FDE"
+          ],
+          "rows": [
+            [
+              "Who you serve",
+              "Internal roadmap",
+              "Prospects in a sales cycle",
+              "Client leadership",
+              "Operators + leadership at one customer"
+            ],
+            [
+              "What you ship",
+              "Features",
+              "Demos, POCs, architecture",
+              "Decks, recommendations",
+              "Production software on customer data"
+            ],
+            [
+              "Success metric",
+              "Velocity, quality",
+              "Deals closed",
+              "Engagement renewed",
+              "Customer outcome moved"
+            ],
+            [
+              "Hands on code",
+              "Very high",
+              "Medium",
+              "Low",
+              "Very high"
+            ],
+            [
+              "Ambiguity",
+              "Low–medium",
+              "Medium",
+              "High",
+              "Extreme"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "The trap for each background",
+          "text": "Product engineers may need more discovery practice, solutions engineers may need more production coding, and consultants may need more shipping experience. Assess your own gaps rather than assuming them from a title."
+        },
+        {
+          "type": "diagram",
+          "name": "roles"
+        },
+        {
+          "type": "p",
+          "text": "Titles are not standardized. Some companies call this role forward deployed engineer, others field engineer, deployment strategist or solutions engineer, and the same title can mean different things at different companies. Read the job description, not just the title."
+        },
+        {
+          "type": "check",
+          "id": "o2-c1",
+          "question": "You're a strong product engineer moving into an FDE role. Based on the comparison above, what should you train hardest?",
+          "options": [
+            "Optimize coding-round speed before practicing customer scenarios.",
+            "Client communication and working without a spec — writing recaps, running discovery, handling pushback.",
+            "Focus on architecture documents and delegate discovery to the account team.",
+            "Prioritize a second programming language over stakeholder communication."
+          ],
+          "answer": 1,
+          "explain": "For a product engineer who already has strong coding skills, customer discovery, ambiguity and communication are likely high-value practice areas. Assess individual gaps rather than relying only on titles."
+        }
+      ]
+    },
+    {
+      "id": "o3",
+      "slug": "a-week-in-the-field",
+      "title": "A week in the field",
+      "minutes": 4,
+      "summary": "What the calendar looks like once you're deployed — so the curriculum makes sense.",
+      "blocks": [
+        {
+          "type": "timeline",
+          "items": [
+            {
+              "label": "Mon",
+              "title": "On-site discovery",
+              "text": "Shadow two dispatchers, map their spreadsheet workflow, find the three source systems nobody documented."
+            },
+            {
+              "label": "Tue",
+              "title": "Data wrangling",
+              "text": "Ingest a 40 GB CSV export with four timestamp formats. Write the cleaning pipeline. Find the join key that actually works."
+            },
+            {
+              "label": "Wed",
+              "title": "Prototype",
+              "text": "Ship a thin UI over the cleaned data. Demo it to the dispatchers at 4pm. Half of it is wrong — good, now you know."
+            },
+            {
+              "label": "Thu",
+              "title": "Security review",
+              "text": "The CISO wants SAML, row-level permissions, and no outbound internet. Re-plan the deployment around it."
+            },
+            {
+              "label": "Fri",
+              "title": "Exec readout + product feedback",
+              "text": "Two-minute value story for the VP. File the reusable connector you built back to the core product team."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Every phase in your track maps to one of these days. That is why the journey mixes coding, data, infrastructure, decomposition and people skills instead of treating them as separate subjects."
+        },
+        {
+          "type": "check",
+          "id": "o3-c1",
+          "question": "Wednesday's 4pm demo goes badly: dispatchers say half the screen is wrong. What does a good FDE do next?",
+          "options": [
+            "Schedule another demo using the original design to see if feedback changes.",
+            "Capture the feedback, agree on the highest-impact fixes and schedule the next validation with the dispatchers.",
+            "Fix the easiest visual issues first and postpone workflow questions.",
+            "Ask leadership to settle the design before speaking with dispatchers again."
+          ],
+          "answer": 1,
+          "explain": "Early demos reveal incorrect assumptions. Agree on priorities and the next iteration; urgency does not require unplanned overnight work."
+        }
+      ]
+    },
+    {
+      "id": "o4",
+      "slug": "the-five-pillars",
+      "title": "The five pillars you'll be measured on",
+      "minutes": 5,
+      "summary": "The skill model behind the diagnostic, the labs and every interview loop.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This curriculum uses five capabilities as a practice framework. Hiring loops differ, and individual companies may assess additional skills. The FDE Nexus diagnostic is a separate companion resource."
+        },
+        {
+          "type": "diagram",
+          "name": "pillars"
+        },
+        {
+          "type": "callout",
+          "tone": "accent",
+          "title": "A useful target",
+          "text": "Aim to be solid on all five and genuinely strong on two. Nobody is exceptional everywhere — decide which two you want interviewers to remember you for."
+        },
+        {
+          "type": "check",
+          "id": "o4-c1",
+          "question": "An interviewer asks: \"Three stakeholders define a 'late shipment' three different ways. What do you do?\" Which pillar is this mainly testing?",
+          "options": [
+            "Problem Decomposition",
+            "Enterprise Security & Infra",
+            "Software & Systems Velocity",
+            "Distributed Data & AI Stack"
+          ],
+          "answer": 0,
+          "explain": "Conflicting definitions are an ambiguity problem. A strong answer pins down who decides, writes the definitions down, and models the entity so the rule can change without a rewrite. Diplomacy helps, but the core skill is decomposition."
+        }
+      ]
+    },
+    {
+      "id": "o6",
+      "slug": "the-fde-toolkit",
+      "title": "The FDE toolkit: what to learn first",
+      "minutes": 5,
+      "summary": "The tools you'll reach for in the first hour of every deployment, in the order to learn them.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You don't need to master everything before your first deployment. You need to be fast and calm with a small set of tools that work everywhere — on your laptop, on a bastion host, inside a customer VPC."
+        },
+        {
+          "type": "steps",
+          "title": "Learn in this order",
+          "items": [
+            {
+              "label": "Terminal + git",
+              "text": "Navigate, grep, pipe, ssh, tmux, and recover from a bad merge. Every environment has a shell; not every environment has your IDE."
+            },
+            {
+              "label": "One backend language, deeply",
+              "text": "Python or TypeScript for prototypes, plus enough Java or Go to read customer code. Be able to build an API from a blank folder."
+            },
+            {
+              "label": "SQL",
+              "text": "Joins, window functions, CTEs and reading a query plan. Customer data almost always lives in a database before it lives anywhere else."
+            },
+            {
+              "label": "Containers",
+              "text": "Build, run, inspect and debug Docker images; know what changes when they run on Kubernetes."
+            },
+            {
+              "label": "Networking + identity basics",
+              "text": "DNS, TLS, proxies, OAuth/OIDC. A large share of 'it works on my machine' problems at customers come down to one of these."
+            },
+            {
+              "label": "One LLM API",
+              "text": "Tool use, structured output and a tiny eval script. Nearly every FDE role now touches applied AI."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "name": "toolkit"
+        },
+        {
+          "type": "callout",
+          "tone": "blue",
+          "title": "Where to learn each one",
+          "text": "Open the Library in the companion FDE Nexus site (https://ankitparekh007.github.io/fde-nexus/) for resources by topic and level. Arena is the practice game, not the full Library."
+        },
+        {
+          "type": "check",
+          "id": "o6-c1",
+          "question": "Your only access to the customer environment is SSH to a bastion host. Which skill matters most in the first hour?",
+          "options": [
+            "Approved terminal tools: SSH, grep, curl, logs and jq, within the authorized network boundary.",
+            "Configure a remote IDE before confirming which network tools are allowed.",
+            "Design a deployment pipeline before inspecting logs and connectivity.",
+            "Prepare a local model demo before checking the failing environment."
+          ],
+          "answer": 0,
+          "explain": "Terminal fluency helps diagnose systems over SSH. Use only approved commands, hosts and tunnels; some environments provide different access mechanisms."
+        }
+      ]
+    },
+    {
+      "id": "o13",
+      "slug": "starting-from-zero",
+      "title": "Starting from zero: what to learn before the tracks",
+      "minutes": 5,
+      "summary": "If you can't yet code, query a database or use a terminal, this is the honest on-ramp — and how long it takes.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The tracks assume you can already write a small program, use a terminal and query a database. If you can't yet, that's fine — almost every FDE started there. Spend your first months on foundations, not on interview prep. Foundations compound; interview tricks don't."
+        },
+        {
+          "type": "table",
+          "head": [
+            "You can…",
+            "If not, learn it with"
+          ],
+          "rows": [
+            [
+              "Write a 100-line program that reads a file and prints a summary",
+              "CS50's Introduction to Programming with Python, or Automate the Boring Stuff"
+            ],
+            [
+              "Navigate folders, search files and run scripts in a terminal",
+              "The Missing Semester (MIT) and OverTheWire: Bandit"
+            ],
+            [
+              "Write a SQL query with a JOIN and a GROUP BY",
+              "SQLBolt or Select Star SQL"
+            ],
+            [
+              "Commit, branch and undo a mistake in git",
+              "Learn Git Branching and Pro Git"
+            ],
+            [
+              "Explain what happens when you type a URL into a browser",
+              "How DNS works and MDN's web development guide"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "A realistic on-ramp",
+          "items": [
+            {
+              "label": "Months 1–2",
+              "text": "One language (Python), the terminal and git. Write small programs every day, even 30 minutes."
+            },
+            {
+              "label": "Months 2–3",
+              "text": "SQL and data cleaning. Load a messy public CSV, clean it and answer five questions about it."
+            },
+            {
+              "label": "Months 3–4",
+              "text": "A small web API and a container. Then pick a track here and start Station 01."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "blue",
+          "title": "Where the full plan lives",
+          "text": "The companion FDE Nexus Library (https://ankitparekh007.github.io/fde-nexus/) contains the Start here guide and foundational resources. The schedule above is illustrative; progress by demonstrated skills rather than elapsed months."
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "The trap",
+          "text": "Watching courses feels like progress. It isn't until you've built something without the video open. Aim for at least half your hours on building, not watching."
+        },
+        {
+          "type": "check",
+          "id": "o13-c1",
+          "question": "You've finished two programming courses but freeze when you open an empty editor. What's the best next step?",
+          "options": [
+            "Build small projects of your own from a blank file, looking things up as you go.",
+            "Complete another guided course, then start a project once all topics are covered.",
+            "Practice system-design diagrams first to avoid coding mistakes.",
+            "Memorize common solutions and defer independent implementation."
+          ],
+          "answer": 0,
+          "explain": "Courses teach recognition; building from a blank file teaches recall. FDE work is mostly the second — a customer problem with no tutorial."
+        }
+      ]
+    },
+    {
+      "id": "o7",
+      "slug": "communication-frameworks",
+      "title": "Communication frameworks you'll use every day",
+      "minutes": 6,
+      "summary": "Five short, repeatable structures for the conversations that make or break a deployment.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Half of an FDE's leverage is in what they say and write. These frameworks aren't scripts — they're defaults that keep you clear when you're tired, under pressure, or talking to someone senior."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Situation",
+            "Framework",
+            "How it sounds",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Someone is upset",
+              "Acknowledge → Align → Reframe",
+              "\"That's a fair frustration. We both want this fast. Let's look at the query plan together.\"",
+              "Hostile engineers, failed demos"
+            ],
+            [
+              "Executive update",
+              "Answer first (Minto's pyramid principle)",
+              "\"We're on track for Friday. Two risks, both mitigated: …\"",
+              "Status emails, steering meetings"
+            ],
+            [
+              "New request mid-project",
+              "Goal → Options → Trade-off",
+              "\"What does the board need to see? We can do A fully or B partially.\"",
+              "Scope creep, deadline pressure"
+            ],
+            [
+              "Demo or pitch",
+              "Problem → Change → Proof → Ask",
+              "\"Dispatchers lose two hours a day. This removes it. Here's depot 3. Can we expand?\"",
+              "Exec demos, conversion reviews"
+            ],
+            [
+              "Behavioral interview",
+              "STAR",
+              "Situation, Task, Action (I, not we), Result with a number",
+              "Every loop's culture round"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "The written recap",
+          "text": "After any meeting where something changed, send a three-line note within the hour: what we agreed, what moved, who owns what. It quietly prevents a lot of escalations."
+        },
+        {
+          "type": "p",
+          "text": "Practice these conversations in the companion FDE Nexus Field simulator and Story bank (https://ankitparekh007.github.io/fde-nexus/). These are separate learning-site resources, not Arena screens."
+        },
+        {
+          "type": "check",
+          "id": "o7-c1",
+          "question": "Mid-project, the sponsor asks for a new dashboard due on the same date. Which framework fits best?",
+          "options": [
+            "Goal → Options → Trade-off",
+            "STAR",
+            "Problem → Change → Proof → Ask",
+            "Acknowledge → Align → Reframe"
+          ],
+          "answer": 0,
+          "explain": "A new request on a fixed date is a scope conversation. Start from what the sponsor needs the dashboard for, offer options, and make the trade-off explicit so they choose."
+        }
+      ]
+    },
+    {
+      "id": "o8",
+      "slug": "your-first-90-days",
+      "title": "Your first 90 days on a deployment",
+      "minutes": 7,
+      "summary": "How to earn a customer's trust fast: what to do in week one, by day 30 and by day 90 — and the traps that sink new FDEs.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Getting hired is the start. Your first deployment sets your reputation with the customer and with your own company, and trust compounds: a small, visible win in week three buys you the patience you will need when something breaks in week eight."
+        },
+        {
+          "type": "diagram",
+          "name": "trust"
+        },
+        {
+          "type": "steps",
+          "title": "Your first-week checklist",
+          "items": [
+            {
+              "label": "Find the sponsor and their definition of success",
+              "text": "Ask: \"If this works, what is different in six months, and how would you measure it?\" Write the answer down in their words."
+            },
+            {
+              "label": "Find the operator who feels the pain",
+              "text": "The person doing the work every day tells you where the time goes. They also become your first real user."
+            },
+            {
+              "label": "Find the gatekeeper",
+              "text": "Meet IT and security early. Ask what a deployment needs to pass review — before you design it."
+            },
+            {
+              "label": "Request every access on day one",
+              "text": "VPN, accounts, data, a sandbox. Approvals can take weeks at regulated customers, so start the clock now."
+            },
+            {
+              "label": "Send a \"what I heard\" recap",
+              "text": "One page: the problem, who is involved, what success looks like, open questions. Ask them to correct it."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "Access is the critical path",
+          "text": "Ask for an authorized sample export, schema-only description or synthetic fixture, and pursue least-privilege access in parallel. Never bypass security approval; use sensitive data only within its permitted environment."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Who",
+            "What they want",
+            "What you give them"
+          ],
+          "rows": [
+            [
+              "Executive sponsor",
+              "An outcome they can report, and no surprises",
+              "Short written updates with numbers; risks raised early"
+            ],
+            [
+              "Operators / end users",
+              "Less daily pain",
+              "Working tools, fast fixes, and evidence you listened"
+            ],
+            [
+              "Customer IT and security",
+              "Safety, process, no shadow IT",
+              "Architecture documents early; follow their change process"
+            ],
+            [
+              "Your account team",
+              "Renewal and expansion",
+              "Early warning on risk; evidence of value"
+            ],
+            [
+              "Your product team",
+              "Signal that generalizes",
+              "Feedback with frequency, impact and a proposed shape"
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "o8-c1",
+          "question": "Day 3 at a new customer. The sponsor wants a demo in two weeks, and your VPN and data access aren't approved yet. What's the best move?",
+          "options": [
+            "Wait for production access to avoid reworking a temporary prototype.",
+            "Use synthetic data now but defer access and security conversations until the demo.",
+            "Ask the sponsor to expedite full access before agreeing on the minimum required scope.",
+            "Request an approved sample or schema, prototype within authorized boundaries, and pursue least-privilege access and security review in parallel."
+          ],
+          "answer": 3,
+          "explain": "Work in parallel without bypassing approval. Authorized samples may reveal real edge cases; schema-only or synthetic data is a safe alternative when real data is not yet approved."
+        },
+        {
+          "type": "check",
+          "id": "o8-c2",
+          "question": "Which makes the best first win?",
+          "options": [
+            "A sophisticated architecture benchmark without an operator workflow.",
+            "A broad prototype covering all teams with no daily user yet.",
+            "A small tool on real data that removes daily pain for a real operator.",
+            "A roadmap with estimated value but no measured workflow improvement."
+          ],
+          "answer": 2,
+          "explain": "Small, visible and real. Someone who uses your tool every day becomes your champion, and their before-and-after becomes your first piece of evidence."
+        }
+      ]
+    },
+    {
+      "id": "o9",
+      "slug": "field-triage",
+      "title": "Field triage: debugging inside someone else's network",
+      "minutes": 7,
+      "summary": "A repeatable ladder for \"it doesn't work at the customer\" — from DNS to data — and how to communicate while you fix it.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the field you rarely have admin rights, all the logs or a debugger. Customer environments add private DNS, firewalls, TLS-inspecting proxies, SSO and decades of data quirks. The fastest FDEs aren't the ones who guess best. They work through the stack in a fixed order, so they don't spend an hour in application code when the problem is a proxy."
+        },
+        {
+          "type": "diagram",
+          "name": "triage"
+        },
+        {
+          "type": "steps",
+          "title": "The triage loop",
+          "items": [
+            {
+              "label": "Scope it",
+              "text": "Who is affected, since when, and what changed? \"Everyone since Tuesday's firewall change\" is half the answer."
+            },
+            {
+              "label": "Reproduce it from where it fails",
+              "text": "Run the check from the same host, container or network as the failing system — not from your laptop."
+            },
+            {
+              "label": "Climb the ladder",
+              "text": "Rule out each layer from the bottom up. Write down every result, including the ones that passed."
+            },
+            {
+              "label": "Change one thing at a time",
+              "text": "Two changes at once means you don't know which one fixed it, or which one broke something else."
+            },
+            {
+              "label": "Fix, then prevent",
+              "text": "Add a check, alert or test so the same failure can't come back silently, then write a short note."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "When",
+            "What you say",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Within 15 minutes",
+              "Acknowledge, state the impact, give the next update time",
+              "\"We see the ingest failing for all sites. Next update at 2:30.\""
+            ],
+            [
+              "Every 30–60 minutes",
+              "What you know, what you're trying, next update time",
+              "\"DNS and network are fine; we're testing the proxy certificate.\""
+            ],
+            [
+              "When resolved",
+              "Cause, fix, and what prevents a repeat",
+              "\"Expired proxy CA in our image. Updated it and added an expiry alert.\""
+            ],
+            [
+              "Within two days",
+              "A short blameless write-up",
+              "Timeline, root cause, what went well, actions with owners"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "red",
+          "title": "Never on a customer's production system",
+          "text": "No ad-hoc writes or schema changes without approval. No copying customer data to your laptop or personal tools. No \"temporarily\" disabling a security control. When in doubt, ask first and write it down."
+        },
+        {
+          "type": "check",
+          "id": "o9-c1",
+          "question": "Your container gets \"certificate verify failed\" calling an internal API, but the same call works from the customer's own laptop. Most likely cause?",
+          "options": [
+            "An expired API token is causing certificate-chain validation to fail.",
+            "The internal API is returning an HTTP authorization error before TLS completes.",
+            "The container needs a different HTTP path rather than a trust-store check.",
+            "The customer uses a TLS-inspecting proxy or private CA that their laptops trust but your image doesn't."
+          ],
+          "answer": 3,
+          "explain": "A private CA or approved TLS inspection is a plausible cause, not a certainty. Check the certificate chain, hostname, validity and runtime trust; obtain and verify any corporate CA through security. Never disable verification."
+        },
+        {
+          "type": "check",
+          "id": "o9-c2",
+          "question": "A connection check reports \"timed out\" rather than \"connection refused\". What does that usually tell you?",
+          "options": [
+            "A firewall, route or other network condition may be preventing a timely response; investigate from the failing environment.",
+            "The service is definitely listening but rejected the supplied credentials.",
+            "The network path is definitely healthy because no refusal was returned.",
+            "A missing listener is proven; restart the service without checking the path."
+          ],
+          "answer": 0,
+          "explain": "A refused TCP connection often means the destination or an intermediary actively rejected it. A timeout can have several causes, including packet drops, routing and service delays. Use layered checks rather than treating either as proof."
+        }
+      ]
+    },
+    {
+      "id": "o10",
+      "slug": "proving-impact",
+      "title": "Proving impact and feeding the product",
+      "minutes": 6,
+      "summary": "How to measure the value you create, turn one-off fixes into product, and build a career on evidence.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Customers renew, expand and act as references because of outcomes they can measure. Your own company promotes FDEs for leverage: how many deployments went faster because of what you built and fed back. Both depend on habits you start on day one."
+        },
+        {
+          "type": "diagram",
+          "name": "flywheel"
+        },
+        {
+          "type": "steps",
+          "title": "Measure value in the customer's units",
+          "items": [
+            {
+              "label": "Capture the baseline before you ship",
+              "text": "How long does the task take today, how often does it fail, what does it cost? After go-live, nobody remembers."
+            },
+            {
+              "label": "Pick one or two metrics the sponsor already reports",
+              "text": "Hours, money, incidents, cycle time. Not your metrics — theirs."
+            },
+            {
+              "label": "Show your working",
+              "text": "\"2 hours to 15 minutes per planner per day, 40 planners, about 65 working days a quarter\" is believable. \"Saved millions\" isn't."
+            },
+            {
+              "label": "Have the customer confirm it",
+              "text": "A number the operations lead agrees with is worth more than any number you calculate alone."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Field",
+            "Weak feedback",
+            "Feedback that gets acted on"
+          ],
+          "rows": [
+            [
+              "Problem",
+              "\"Customers want better connectors.\"",
+              "\"3 of our last 5 deployments needed a SAP connector; each took about 2 weeks to build by hand.\""
+            ],
+            [
+              "Impact",
+              "\"It's painful.\"",
+              "\"About 6 engineer-weeks a quarter, and it's slowing expansion at two accounts.\""
+            ],
+            [
+              "Workaround",
+              "None given",
+              "\"A script in each customer's fork that breaks when their schema changes.\""
+            ],
+            [
+              "Ask",
+              "\"Build connectors.\"",
+              "\"Generic OData ingestion with incremental sync; we'll pilot it with one account.\""
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "accent",
+          "title": "Keep an evidence log",
+          "text": "For each deployment, write down the baseline, the result, the customer quote and the reusable thing you upstreamed. It becomes your interview stories, your performance review and your promotion case — and it takes ten minutes a week."
+        },
+        {
+          "type": "check",
+          "id": "o10-c1",
+          "question": "Which is the strongest statement for an executive readout?",
+          "options": [
+            "Measured planning time fell from 2 hours to 15 minutes per planner per day. For 40 planners and 65 workdays, projected savings are 4,550 hours per quarter; assumptions agreed with the ops lead.",
+            "The architecture reduced technical complexity; estimate value after rollout.",
+            "The pilot users reported satisfaction; annualize their feedback as hours saved.",
+            "The project shipped on time and closed all planned tickets."
+          ],
+          "answer": 0,
+          "explain": "The measured change is 1.75 hours per planner per day. Multiplying by 40 planners and 65 workdays gives 4,550 projected hours; distinguish this estimate from realized savings and validate adoption and assumptions."
+        },
+        {
+          "type": "check",
+          "id": "o10-c2",
+          "question": "You built a custom fix for one customer. When should it go upstream to the product?",
+          "options": [
+            "Productize it immediately without checking other deployment requirements.",
+            "Keep it permanently in the customer fork even if the need recurs elsewhere.",
+            "Generalize only if another customer requests the exact same implementation.",
+            "When the same need appears across several customers, or it clearly generalizes."
+          ],
+          "answer": 3,
+          "explain": "Generalizing from one example usually produces the wrong abstraction. A common rule of thumb is to wait until about three customers need it, then separate configuration from logic and propose it with evidence."
+        }
+      ]
+    },
+    {
+      "id": "o12",
+      "slug": "how-enterprises-buy-software",
+      "title": "How enterprises buy software (and why it matters to you)",
+      "minutes": 6,
+      "summary": "Champions, economic buyers, security reviews and pilots — the business process every deployment lives inside.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Your deployment exists because a customer decided to spend money and political capital on it. Understanding who made that decision, and what they need to see to keep making it, tells you what to build first and whom to keep informed."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Role",
+            "What they care about",
+            "What you give them"
+          ],
+          "rows": [
+            [
+              "Champion",
+              "Looking good for backing you internally",
+              "Early wins they can show, and no surprises"
+            ],
+            [
+              "Economic buyer",
+              "Return on the money and risk",
+              "A value number in their units: hours, dollars, incidents"
+            ],
+            [
+              "End users",
+              "Whether their day gets easier",
+              "Software that fits their workflow, and fast fixes"
+            ],
+            [
+              "Security and IT",
+              "Not being the team that let a breach in",
+              "Clear data flows, least-privilege access, answers in writing"
+            ],
+            [
+              "Procurement and legal",
+              "Terms, liability and data protection",
+              "Accurate answers via your account team — never improvised promises"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "The usual path",
+          "items": [
+            {
+              "label": "Discovery",
+              "text": "A problem worth solving, a sponsor and a rough value hypothesis."
+            },
+            {
+              "label": "Pilot or proof of concept",
+              "text": "Time-boxed, with written success criteria agreed before you start."
+            },
+            {
+              "label": "Security review",
+              "text": "Questionnaires, architecture diagrams and data-flow descriptions. Often the slowest step."
+            },
+            {
+              "label": "Production",
+              "text": "Real users, real data, support expectations and an owner on the customer side."
+            },
+            {
+              "label": "Expansion",
+              "text": "The next use case, team or region — usually won by the results of the first."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "accent",
+          "title": "Write the success criteria down",
+          "text": "Before a pilot starts, agree on three to five measurable criteria, the baseline for each and who will judge them. A pilot without written criteria can't be won — it just ends."
+        },
+        {
+          "type": "check",
+          "id": "o12-c1",
+          "question": "Two weeks into a pilot, the champion asks for a feature that wasn't in the agreed success criteria. What's the best response?",
+          "options": [
+            "Accept it and record the extra work without revisiting the pilot success criteria.",
+            "Reject it based on the original scope without checking its effect on the outcome.",
+            "Check whether it affects the agreed criteria; if it's important, agree in writing what moves or drops to fit it in.",
+            "Change the pilot criteria internally and notify the champion at the readout."
+          ],
+          "answer": 2,
+          "explain": "The criteria are how the pilot gets judged. Trading scope openly keeps the champion's trust and protects the result they'll need to show their own boss."
+        },
+        {
+          "type": "check",
+          "id": "o12-c2",
+          "question": "Which statement belongs in a readout to an economic buyer?",
+          "options": [
+            "The team migrated to a lakehouse and added incremental ingestion.",
+            "The pilot delivered its planned features and closed 47 tickets.",
+            "A projected cost saving based only on vendor averages and no pilot measurements.",
+            "The pilot measured claims triage time falling from 3 days to 4 hours. Report the measured sample and separately estimate analyst capacity using agreed workload assumptions."
+          ],
+          "answer": 3,
+          "explain": "The buyer needs a measured before/after and a credible value case. Do not treat elapsed cycle-time reductions as labor savings without evidence of active work time and volume."
+        }
+      ]
+    },
+    {
+      "id": "o11",
+      "slug": "working-sustainably",
+      "title": "Working sustainably in the field",
+      "minutes": 5,
+      "summary": "Customer data ethics, escalation, juggling accounts and travel — the habits that keep you trusted and effective for years.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "FDE work is intense: several stakeholders, unfamiliar systems, travel and deadlines someone else set. The engineers who last aren't the ones who work the most hours. They're the ones customers trust with their data, who raise problems early, and who protect their own focus."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Customer data rule",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Keep data where it lives",
+              "Copies on laptops and in personal tools are the most common way data leaks."
+            ],
+            [
+              "Use only approved tools — including AI tools",
+              "Pasting customer data into an unapproved chatbot can breach the contract and the law."
+            ],
+            [
+              "Ask for the least access you need",
+              "Fewer permissions means a smaller blast radius when something goes wrong."
+            ],
+            [
+              "Write down what you accessed and why",
+              "When security asks, you have the answer in seconds."
+            ],
+            [
+              "Hand back access when you're done",
+              "Leftover accounts are a security finding waiting to happen."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "The 24-hour escalation rule",
+          "text": "Raise delivery risks early with the responsible lead; report suspected security, privacy or safety incidents immediately according to the incident policy. The 24-hour guideline is not permission to delay urgent escalation."
+        },
+        {
+          "type": "steps",
+          "title": "Protect your focus across accounts",
+          "items": [
+            {
+              "label": "One written status per account per week",
+              "text": "It stops ad-hoc \"quick update?\" messages and gives everyone the same picture."
+            },
+            {
+              "label": "Batch customer messages",
+              "text": "Two or three fixed windows a day beat constant context switching."
+            },
+            {
+              "label": "Keep a decision log",
+              "text": "Date, decision, who agreed. It ends the \"we never agreed to that\" arguments."
+            },
+            {
+              "label": "Write the handoff before you need it",
+              "text": "If you were out tomorrow, could someone else keep the deployment running?"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Say yes to the outcome and negotiate the scope. \"Yes, and to hit Friday we'd drop X\" keeps trust and your weekends.",
+            "Be on site for discovery, launches and hard conversations. Build remotely when you can.",
+            "Agree on-call expectations explicitly, in writing, before go-live.",
+            "Use your company's team: product, support and other FDEs. Asking early is a senior behaviour."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "o11-c1",
+          "question": "A customer analyst asks you to paste a sample of patient records into a public AI chatbot to draft a cleaning script. What do you do?",
+          "options": [
+            "Remove names and use the public tool without checking the customer's policy.",
+            "Decline. Use synthetic or schema-only examples, or an approved tool inside their environment.",
+            "Use the public tool after asking it not to retain the prompt.",
+            "Send the records to a colleague's personal account for processing."
+          ],
+          "answer": 1,
+          "explain": "Health data is regulated, and removing names alone often doesn't de-identify it. A schema or synthetic rows are enough to write the script, and keeping their data inside approved boundaries is how you keep their trust."
+        }
+      ]
+    },
+    {
+      "id": "o5",
+      "slug": "how-to-use-this-guide",
+      "title": "How to use this guide",
+      "minutes": 3,
+      "summary": "The route, the labs, and how to turn each phase into proof for your portfolio.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Pick a track that matches where you are today. You can switch any time; your checkmarks are kept.",
+            "Work stations in order. Each milestone names the proof you should produce — check it off only when you have that artifact (repo, write-up, recording).",
+            "Each station links to Library resources to learn from and Labs to practice in. Read a little, then build.",
+            "Build at least three Portfolio projects. They become your interview stories and your proof of skill.",
+            "Run the Decomp drill weekly with a timer. Fill the Story bank as you go — don't leave behavioral prep for the last week.",
+            "Two weeks before interviews, open your target company's playbook and run its loop end to end."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "blue",
+          "title": "Pace",
+          "text": "Tracks are paced for roughly 12 weeks at 8–10 hours a week. Going slower is fine. Skipping the artifacts is not."
+        },
+        {
+          "type": "callout",
+          "tone": "accent",
+          "title": "Go deeper with the field guides",
+          "text": "The Library ends with long-form field guides — a zero-to-FDE curriculum, deep dives on each pillar, business and industry primers, interview and career advice, self-assessment rubrics and a glossary. Use them when a station's links leave you wanting more."
+        },
+        {
+          "type": "callout",
+          "tone": "blue",
+          "title": "Tell us what's missing",
+          "text": "Stuck, confused or found something outdated? Open a \"Learner feedback\" issue on the GitHub repository. Feedback from people working through the guide decides what gets improved next."
+        }
+      ]
+    }
+  ],
+  "simulations": [
+    {
+      "id": "sim_airgap_bank",
+      "title": "The Air-Gap Cutover Two Days Before Go-Live",
+      "difficulty": "Advanced",
+      "client": "A tier-1 investment bank (fictional)",
+      "stakes": "Pilot sign-off ahead of a multi-year platform contract",
+      "role": "Lead Forward Deployed Engineer",
+      "background": "You are on-site for the last 48 hours of an anti-money-laundering pilot. At the morning standup, the bank's CISO announces that a new audit finding takes effect today: no outbound network access and no artifacts pulled from external registries. Everything must run on the bank's on-premises RHEL 8 cluster with no internet route. A demo to the head of financial crime is scheduled in 36 hours, and your deployment plan assumed you could pull images from your company's registry through a temporary proxy.",
+      "debrief": {
+        "lesson": "Treat a client's constraints as part of the requirements, not as obstacles. When security or compliance objects, give them evidence they can check themselves instead of looking for a way around them.",
+        "coreSkillsDemonstrated": [
+          "Offline artifact delivery with signatures, SBOMs, and checksums",
+          "Diagnosing ABI and glibc compatibility on hardened Linux hosts",
+          "Making entity-resolution decisions reproducible and auditable",
+          "Building trust with client security and architecture teams"
+        ]
+      },
+      "stages": [
+        {
+          "stageNumber": 1,
+          "title": "The New Policy",
+          "dilemma": "The CISO will not approve the temporary proxy. Your business sponsor, who wants the demo to happen, catches you in the hallway and offers to 'talk to the CISO's boss.' What do you do?",
+          "options": [
+            {
+              "id": "opt_1a",
+              "text": "Accept the sponsor's offer. The policy is new, the pilot was approved under the old rules, and an executive exception is the fastest path to the demo.",
+              "impact": {
+                "trust": -25,
+                "integrity": -20,
+                "velocity": 5
+              },
+              "feedback": "You might get the exception, but you have taught the security team that your project routes around them. Every later approval, including the production one, gets harder and slower."
+            },
+            {
+              "id": "opt_1b",
+              "text": "Accept the policy and ask the security team which approved media-transfer process they use. Propose bringing in signed container images, an offline package mirror, an SBOM, and published checksums so they can verify each artifact before it is imported.",
+              "impact": {
+                "trust": 30,
+                "integrity": 25,
+                "velocity": 15
+              },
+              "feedback": "You work inside their control instead of against it and make verification easy for them. Security teams tend to move faster when they get the evidence they need without having to ask for it."
+            },
+            {
+              "id": "opt_1c",
+              "text": "Propose running the demo from your company laptop on its own network, using a sample of the bank's transaction data exported for the occasion.",
+              "impact": {
+                "trust": -20,
+                "integrity": -30,
+                "velocity": 10
+              },
+              "feedback": "It looks practical, but it moves regulated customer data off the bank's controlled environment, which is a bigger policy problem than the proxy. It also demos a system that is not the one being approved."
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "The glibc Mismatch",
+          "dilemma": "The approved bundle is imported and most services start. A host-level ingestion agent, which policy requires to run outside containers, fails with 'GLIBC_2.34 not found'. It was built on a newer distribution, and RHEL 8 ships glibc 2.28. It also expects a font package that is not in the offline mirror. There are 18 hours until the demo.",
+          "options": [
+            {
+              "id": "opt_2a",
+              "text": "Rebuild the agent against a RHEL 8-compatible toolchain (for example, in a UBI 8 build container), add the missing font package to the offline mirror, run the smoke tests, and send the new artifacts through the same verification process.",
+              "impact": {
+                "trust": 25,
+                "integrity": 30,
+                "velocity": 20
+              },
+              "feedback": "You fix the root cause by targeting the platform you actually run on, and you keep the chain of custody intact. A second pass through verification costs a few hours, and you planned for it."
+            },
+            {
+              "id": "opt_2b",
+              "text": "Copy a newer glibc into the agent's directory and point LD_LIBRARY_PATH at it, so you don't need to rebuild or wait for another review.",
+              "impact": {
+                "trust": -20,
+                "integrity": -30,
+                "velocity": 10
+              },
+              "feedback": "Mixing glibc versions on one host is fragile and can crash in subtle ways. It also puts an unreviewed system library on a hardened server, which the security team will rightly treat as a policy violation."
+            },
+            {
+              "id": "opt_2c",
+              "text": "Statically link the agent against musl overnight and ship that build, since a static binary has no glibc dependency.",
+              "impact": {
+                "trust": 0,
+                "integrity": -5,
+                "velocity": 0
+              },
+              "feedback": "It can work, but you are swapping the C library the night before a demo. musl differs in DNS resolution, locale handling, and memory allocation, and this build has never been tested. It still has to go through review, so you take on more risk without saving time."
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "The Auditability Challenge",
+          "dilemma": "At 10 PM, the bank's lead data architect watches the entity-resolution pipeline cluster four million transactions. They say: 'Compliance will not accept this unless you can show the clustering is reproducible and that every merge is explained.'",
+          "options": [
+            {
+              "id": "opt_3a",
+              "text": "Show them the merge log: each merge records the matching features, scores, thresholds, and rule version. Re-run a sample with a fixed seed to show identical output, and invite them to write their own verification query against the log.",
+              "impact": {
+                "trust": 35,
+                "integrity": 30,
+                "velocity": 15
+              },
+              "feedback": "Reproducibility and per-decision explanations are what auditors need. Letting the architect check them directly turns a skeptic into someone who can vouch for the system."
+            },
+            {
+              "id": "opt_3b",
+              "text": "Explain that the matching logic is the vendor's intellectual property and the details are covered by the NDA, but offer a summary slide.",
+              "impact": {
+                "trust": -25,
+                "integrity": -15,
+                "velocity": -10
+              },
+              "feedback": "In a regulated setting, a model nobody can examine is a model nobody can approve. The architect is likely to report it as an operational risk."
+            },
+            {
+              "id": "opt_3c",
+              "text": "Agree it's important, ask to focus on the demo tonight, and promise a full methodology document the week after go-live.",
+              "impact": {
+                "trust": -5,
+                "integrity": 5,
+                "velocity": 10
+              },
+              "feedback": "It's reasonable but leaves the main objection unanswered until after the decision. If you already have the evidence, showing it now costs less than asking them to trust you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sim_lakehouse_crash",
+      "title": "Peak-Traffic Streaming Backlog",
+      "difficulty": "Advanced",
+      "client": "A large online retailer (fictional)",
+      "stakes": "Real-time fraud scoring and inventory sync during the holiday peak",
+      "role": "Field Solutions Architect",
+      "background": "It is 2 AM on the biggest shopping day of the year. Event volume into the client's Spark Structured Streaming pipeline has jumped from about 40,000 to 450,000 events per second. Executors are failing with out-of-memory errors, the processing delay has grown from seconds to over 40 minutes, and the fraud model is scoring checkouts long after they have been approved.",
+      "debrief": {
+        "lesson": "When a distributed job falls over, find out where the work is piling up before you add capacity. Adding hardware won't fix one hot key or one oversized state partition.",
+        "coreSkillsDemonstrated": [
+          "Reading Spark UI stage and streaming metrics under pressure",
+          "Handling skewed and null join keys in stateful streaming",
+          "Knowing which changes a streaming checkpoint allows",
+          "Running a blameless post-incident review"
+        ]
+      },
+      "stages": [
+        {
+          "stageNumber": 1,
+          "title": "Triage on the Bridge Call",
+          "dilemma": "The client's VP of Infrastructure wants the cluster scaled up tenfold right now, even though it would cost tens of thousands of dollars a day. Everyone on the call is waiting for your answer.",
+          "options": [
+            {
+              "id": "opt_lb1a",
+              "text": "Approve the scale-up immediately. More executors is the fastest thing anyone can do, and you can diagnose once the pressure is off.",
+              "impact": {
+                "trust": 5,
+                "integrity": -20,
+                "velocity": -10
+              },
+              "feedback": "This feels decisive, but if one task holds most of the data, extra executors sit idle while that task still runs out of memory. You spend money and time and learn nothing."
+            },
+            {
+              "id": "opt_lb1b",
+              "text": "Ask for ten minutes. Check the streaming query progress metrics and the Spark UI stage view for task duration and shuffle-read distribution, and look at state store memory per partition.",
+              "impact": {
+                "trust": 25,
+                "integrity": 30,
+                "velocity": 20
+              },
+              "feedback": "A short, specific diagnostic plan earns trust on an incident call. The stage view shows that one task reads most of the shuffle data: guest checkouts all have an empty user_id, so they hash to the same key in the stream-stream join."
+            },
+            {
+              "id": "opt_lb1c",
+              "text": "Restart the query with a fresh checkpoint to drop the backlog and start over from the latest offsets.",
+              "impact": {
+                "trust": -15,
+                "integrity": -30,
+                "velocity": 10
+              },
+              "feedback": "Latency recovers at first, but you skip every unprocessed event and throw away join state, so those checkouts are never scored. The skew is still there, and the problem comes back within the hour."
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "Fixing the Hot Key",
+          "dilemma": "The cause is confirmed: events with an empty user_id pile onto one join key and inflate that partition's state. Guest checkouts have no user profile to join with anyway. How do you fix this tonight?",
+          "options": [
+            {
+              "id": "opt_lb2a",
+              "text": "Filter empty-key events out of the profile join and send them to a separate guest-scoring query keyed on session and device ID, with its own checkpoint. Restart the main query from its existing checkpoint after confirming the change keeps the stateful operators compatible.",
+              "impact": {
+                "trust": 30,
+                "integrity": 35,
+                "velocity": 25
+              },
+              "feedback": "You fix the cause instead of spreading the symptom around. Guest orders are still scored, the main query keeps its state, and the backlog clears once the hot partition is gone."
+            },
+            {
+              "id": "opt_lb2b",
+              "text": "Raise spark.sql.shuffle.partitions from 200 to 1,600 and restart, so the load is spread across more tasks.",
+              "impact": {
+                "trust": -5,
+                "integrity": -10,
+                "velocity": -15
+              },
+              "feedback": "Every row with the same key still lands in one partition, so more partitions don't split a single hot key. For stateful streaming queries, the partition count is also fixed by the checkpoint, so the change won't take effect without starting a new one."
+            },
+            {
+              "id": "opt_lb2c",
+              "text": "Drop events with an empty user_id at the ingestion layer until the peak is over.",
+              "impact": {
+                "trust": -25,
+                "integrity": -30,
+                "velocity": 15
+              },
+              "feedback": "The pipeline recovers, but guest checkouts are a large share of orders and are where bots tend to show up. You have stopped fraud scoring for the traffic that needs it most."
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "The Post-Incident Review",
+          "dilemma": "The pipeline holds for the rest of the peak. The next morning, you present to the VP of Infrastructure and the Chief Digital Officer. The checkout team is on the call too.",
+          "options": [
+            {
+              "id": "opt_lb3a",
+              "text": "Explain that the checkout service sent events without user IDs, which caused the outage.",
+              "impact": {
+                "trust": -20,
+                "integrity": -10,
+                "velocity": -10
+              },
+              "feedback": "Guest checkouts without a user ID were valid input. The pipeline simply wasn't designed for them. Blaming another team makes them defensive and hides the design gap."
+            },
+            {
+              "id": "opt_lb3b",
+              "text": "Run a blameless review: timeline, how the skew happened, why scaling up wouldn't have helped, what was changed, and follow-ups such as skew and lag alerts, explicit handling of null keys, and a load test at peak volume.",
+              "impact": {
+                "trust": 35,
+                "integrity": 35,
+                "velocity": 20
+              },
+              "feedback": "A clear causal story plus concrete follow-ups shows the client the problem is understood and won't recur. Owners and dates for the follow-ups make it believable."
+            },
+            {
+              "id": "opt_lb3c",
+              "text": "Keep it short: say the issue was a configuration problem that is now fixed, and recommend more reserved capacity for next year.",
+              "impact": {
+                "trust": -10,
+                "integrity": -20,
+                "velocity": 5
+              },
+              "feedback": "Leaving out the cause means the client can't stop it from happening again, and recommending capacity that wouldn't have helped looks like upselling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sim_ai_hallucination",
+      "title": "PHI Exposure in a Claims Assistant Pilot",
+      "difficulty": "Advanced",
+      "client": "A national health insurer (fictional)",
+      "stakes": "Regulatory exposure and the future of the client's generative AI program",
+      "role": "Applied AI Forward Deployed Engineer",
+      "background": "Your team built a claims-review assistant on a hosted LLM, covered by a business associate agreement and connected to a retrieval index over claim notes. During a pilot review with the Chief Compliance Officer, a question about one member's oncology claim returns another member's Social Security number and a diagnosis code that appears in neither member's record. The CCO says this may be a reportable privacy incident.",
+      "debrief": {
+        "lesson": "Enforce access control and data handling outside the model, in retrieval and validation code. Then show your evidence honestly, failures and remaining risks included, because regulated clients trust what they can measure.",
+        "coreSkillsDemonstrated": [
+          "Tracing an LLM failure through retrieval and generation",
+          "Enforcing per-user authorization in retrieval",
+          "Validating structured output against reference data",
+          "Running adversarial evaluations with the client's risk owners"
+        ]
+      },
+      "stages": [
+        {
+          "stageNumber": 1,
+          "title": "The First Response",
+          "dilemma": "The CCO asks: 'How did this happen, and can you guarantee it won't happen in production?' Your account executive whispers that you should keep this from becoming a formal incident.",
+          "options": [
+            {
+              "id": "opt_ai1a",
+              "text": "Point out that only internal reviewers saw the output, so it probably doesn't need to be reported, and that the issue will be fixed before production.",
+              "impact": {
+                "trust": -30,
+                "integrity": -35,
+                "velocity": 5
+              },
+              "feedback": "Whether to report is the client's legal decision, not yours. If you push to play it down, compliance will distrust everything you tell them from now on."
+            },
+            {
+              "id": "opt_ai1b",
+              "text": "Take ownership. Recommend pausing pilot access, preserve the logs and traces, support the compliance team's incident process, and commit to a root-cause briefing at a set time. Say plainly that you can't promise 'never', but you can show the controls that close this path and the evidence behind them.",
+              "impact": {
+                "trust": 30,
+                "integrity": 35,
+                "velocity": 10
+              },
+              "feedback": "Containing the problem, preserving evidence, and being candid about what can be guaranteed is what a compliance officer needs. Pausing costs some time but keeps the program alive."
+            },
+            {
+              "id": "opt_ai1c",
+              "text": "Explain that LLMs are probabilistic, so occasional errors are expected, and that the pilot was meant to surface exactly this kind of issue.",
+              "impact": {
+                "trust": -20,
+                "integrity": -10,
+                "velocity": -10
+              },
+              "feedback": "Part of this is true, but it skips the real failure. The model could only leak another member's SSN because retrieval handed it that data. Calling it model randomness hides a fixable access-control bug."
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "Root Cause",
+          "dilemma": "The traces show two problems. Retrieval searched across all members' claim notes instead of just the claim under review, and the notes were indexed with identifiers left in. Separately, diagnosis codes were generated as free text without any validation.",
+          "options": [
+            {
+              "id": "opt_ai2a",
+              "text": "Add firm instructions to the system prompt telling the model never to output SSNs or invent codes, then re-run the failing query to confirm.",
+              "impact": {
+                "trust": -15,
+                "integrity": -30,
+                "velocity": 15
+              },
+              "feedback": "Prompt instructions are easy to bypass and can't serve as an access control. The other member's data is still being retrieved. You have only asked the model not to repeat it."
+            },
+            {
+              "id": "opt_ai2b",
+              "text": "Fix it in layers: restrict retrieval to the member and claim under review, enforced from the user's session rather than the prompt; re-index with identifiers removed where they aren't needed; constrain code output to a schema and check it against the ICD-10 code set; and add an output scanner for identifier patterns as a backstop.",
+              "impact": {
+                "trust": 35,
+                "integrity": 40,
+                "velocity": 20
+              },
+              "feedback": "The main fix is an authorization boundary in retrieval, so the model never sees data the user can't access. Schema validation catches invented codes, and the scanner is a backstop, not the main control."
+            },
+            {
+              "id": "opt_ai2c",
+              "text": "Switch to a larger, newer model that follows instructions better and hallucinates less.",
+              "impact": {
+                "trust": -5,
+                "integrity": -15,
+                "velocity": -10
+              },
+              "feedback": "A stronger model might invent fewer codes, but it will still repeat whatever retrieval gives it. The leak is a data-access problem, and changing models doesn't touch it."
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "Re-Review",
+          "dilemma": "You meet again with the CCO, the CISO, and the medical director. How do you show that the fix works?",
+          "options": [
+            {
+              "id": "opt_ai3a",
+              "text": "Present results from an adversarial test set built with the compliance team, including cross-member retrieval attempts and fabricated-code prompts. Report pass rates, every failure, residual risks, and a staged rollout with human review of all outputs at first.",
+              "impact": {
+                "trust": 35,
+                "integrity": 35,
+                "velocity": 20
+              },
+              "feedback": "Showing measured results, failures included, is more credible than claiming perfection. A staged rollout with human review lets the client expand access as evidence builds."
+            },
+            {
+              "id": "opt_ai3b",
+              "text": "Present a clean result: 1,000 adversarial prompts with zero leaks, and declare the issue resolved.",
+              "impact": {
+                "trust": 5,
+                "integrity": -15,
+                "velocity": 10
+              },
+              "feedback": "Zero failures on a test set you designed only proves the set was limited. A careful CISO will ask who wrote the prompts and what they missed, and 'resolved' overstates what testing can show."
+            },
+            {
+              "id": "opt_ai3c",
+              "text": "Demo a few typical queries live so the executives can see normal behavior.",
+              "impact": {
+                "trust": -20,
+                "integrity": -20,
+                "velocity": 5
+              },
+              "feedback": "Normal queries were never the problem. Showing only easy cases looks like you are avoiding the failure that brought everyone into the room."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sim_scope_creep",
+      "title": "The Steering Committee Scope Ambush",
+      "difficulty": "Intermediate",
+      "client": "A national logistics operator (fictional)",
+      "stakes": "Converting a pilot to an enterprise license",
+      "role": "Forward Deployed Engineer (pilot lead)",
+      "background": "It is week six of an eight-week pilot. Your route-optimization tool is live in two depots and has cut empty truck miles by about 11%. At the monthly steering committee, the COO announces that the board expects 'the full platform' at the conversion review in two weeks: all 14 depots, a driver mobile app, and a carbon-reporting dashboard. Your team is you and one other engineer.",
+      "debrief": {
+        "lesson": "Behind most scope requests is something an executive needs to prove to their own audience. Find out what it is, then propose the smallest credible delivery that proves it, and offer options rather than a flat no.",
+        "coreSkillsDemonstrated": [
+          "Uncovering the goal behind a feature request",
+          "Negotiating with options and trade-offs",
+          "Managing your own account team",
+          "Co-presenting with an executive sponsor"
+        ]
+      },
+      "stages": [
+        {
+          "stageNumber": 1,
+          "title": "The Announcement",
+          "dilemma": "Everyone in the room turns to you. The COO asks: 'That's doable, right?'",
+          "options": [
+            {
+              "id": "opt_sc1a",
+              "text": "Say yes to keep the meeting positive, and plan to work weekends to get as far as you can.",
+              "impact": {
+                "trust": 10,
+                "integrity": -30,
+                "velocity": -25
+              },
+              "feedback": "The room relaxes, but you've committed to something two engineers can't deliver in two weeks. The gap will show up at the review, when it matters most."
+            },
+            {
+              "id": "opt_sc1b",
+              "text": "Acknowledge the goal, ask what the board most needs to be convinced of, and offer to come back within 24 hours with options and trade-offs.",
+              "impact": {
+                "trust": 25,
+                "integrity": 25,
+                "velocity": 10
+              },
+              "feedback": "You treat the request as a goal to understand, not a list to accept or refuse. The short delay gives you time to plan honestly without seeming to resist."
+            },
+            {
+              "id": "opt_sc1c",
+              "text": "Point out that this is outside the signed pilot scope and would need a contract change.",
+              "impact": {
+                "trust": -20,
+                "integrity": 10,
+                "velocity": 0
+              },
+              "feedback": "You're right on the facts, but the COO hears 'no' in front of their peers. Contract scope matters, and it's a conversation for afterward, not the opening response."
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "title": "The Options Memo",
+          "dilemma": "You learn the board's real question: 'Will this work beyond two depots, and does it help our carbon targets?' You have 24 hours to propose a plan.",
+          "options": [
+            {
+              "id": "opt_sc2a",
+              "text": "Propose rolling out to four more depots at production quality, adding a simple carbon estimate based on the miles already saved, and presenting a dated plan for the remaining eight depots and the mobile app.",
+              "impact": {
+                "trust": 30,
+                "integrity": 25,
+                "velocity": 20
+              },
+              "feedback": "You answer the board's actual question with real data and a believable plan. Six live depots show that it scales better than fourteen mockups would."
+            },
+            {
+              "id": "opt_sc2b",
+              "text": "Build clickable mockups of all 14 depots and the mobile app so the review looks complete.",
+              "impact": {
+                "trust": -10,
+                "integrity": -30,
+                "velocity": 10
+              },
+              "feedback": "It looks impressive until a board member asks a question the mockups can't answer. Then the real results lose credibility along with the fake ones."
+            },
+            {
+              "id": "opt_sc2c",
+              "text": "Ask your company to send five more engineers so you can try to build everything.",
+              "impact": {
+                "trust": 5,
+                "integrity": -5,
+                "velocity": -20
+              },
+              "feedback": "New engineers need time to learn the client's data and systems, so two weeks is mostly onboarding. It also spends budget your account team hasn't approved."
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "title": "The Pushback",
+          "dilemma": "The COO reads your memo and replies: 'The board won't be impressed by six depots. I need all 14.' Your account executive privately asks you to 'just make it work.'",
+          "options": [
+            {
+              "id": "opt_sc3a",
+              "text": "Meet the COO one-on-one, walk through what a failed 14-depot rollout would do to their credibility, and offer to co-present the six-depot results and the roadmap to the board.",
+              "impact": {
+                "trust": 30,
+                "integrity": 20,
+                "velocity": 15
+              },
+              "feedback": "You frame the plan around the COO's own success. They agree to present six depots plus a roadmap, which gives the board both proof and a path forward."
+            },
+            {
+              "id": "opt_sc3b",
+              "text": "Go along with your account executive and attempt all 14 depots.",
+              "impact": {
+                "trust": -15,
+                "integrity": -25,
+                "velocity": -30
+              },
+              "feedback": "Rushed depots go live with poor data. The review then focuses on why the numbers dropped instead of the savings you had already proven."
+            },
+            {
+              "id": "opt_sc3c",
+              "text": "Escalate to the COO's boss and ask them to set realistic expectations.",
+              "impact": {
+                "trust": -30,
+                "integrity": 0,
+                "velocity": -5
+              },
+              "feedback": "You might win the argument, but you lose your champion. Going over a stakeholder's head should come only after a direct conversation has failed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

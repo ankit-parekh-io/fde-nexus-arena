@@ -1,0 +1,82 @@
+name: Release candidate
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: release-candidate-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  candidate:
+    if: (github.event_name == 'pull_request' && github.head_ref == 'launch/l6-release-candidate') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: arena
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: AnkitParekh007/fde-nexus
+          ref: 3eb9c1983df520e214ed17fd492965466ed05623
+          path: learning
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: arena/package-lock.json
+      - name: Locked build and all model/contract tests
+        working-directory: arena
+        env:
+          FDE_LEARNING_DIR: ${{ github.workspace }}/learning
+        run: |
+          npm ci
+          npm run content:check
+          npm test
+          npm run test:release:model
+          npm run test:performance
+          node --test scripts/integrated-acceptance.test.mjs scripts/publication-notices.test.mjs scripts/launch-candidate.test.mjs
+          npm run build
+      - name: Pinned browser tooling
+        working-directory: arena
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.2 axe-core@4.10.3
+          npx playwright install --with-deps chromium firefox webkit
+      - name: Fresh integrated browser acceptance
+        working-directory: arena
+        timeout-minutes: 15
+        run: |
+          node scripts/release-regression.mjs
+          node scripts/integrated-acceptance.mjs
+      - name: Fresh persistence matrix
+        working-directory: arena
+        timeout-minutes: 15
+        run: node scripts/release-regression.mjs --persistence
+      - name: Focused security smoke
+        working-directory: arena
+        run: node scripts/publication-browser-smoke.mjs
+      - name: Package exact accepted artifact
+        working-directory: arena
+        run: node scripts/launch-candidate.mjs
+      - name: Retain only verified static site
+        uses: actions/upload-artifact@v4
+        with:
+          name: arena-release-candidate-${{ github.sha }}
+          path: arena/test-results/launch/site/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Retain evidence (separate from deployable site)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: arena-release-evidence-${{ github.sha }}
+          path: |
+            arena/test-results/launch/manifest.json
+            arena/test-results/release-regression/*.json
+            arena/test-results/persistence/*.json
+          if-no-files-found: warn
+          retention-days: 7

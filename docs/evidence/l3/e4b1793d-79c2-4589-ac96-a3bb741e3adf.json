@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "runId": "e4b1793d-79c2-4589-ac96-a3bb741e3adf",
+  "startedAt": "2026-12-14T13:14:20.529Z",
+  "platform": "darwin",
+  "arch": "arm64",
+  "node": "v24.15.0",
+  "status": "PASS",
+  "acceptance": "DIAGNOSTIC_ONLY_NOT_CERTIFIED",
+  "attempts": [
+    {
+      "method": "tab-switch",
+      "durationMs": 2000,
+      "commands": [
+        {
+          "name": "Target.activateTarget",
+          "params": {
+            "targetId": "7EC28D3FE27FBFB6F7BF75E001557E5E"
+          },
+          "at": "2026-12-14T13:14:23.588Z",
+          "response": {}
+        },
+        {
+          "name": "Browser.getWindowForTarget",
+          "params": {
+            "targetId": "7EC28D3FE27FBFB6F7BF75E001557E5E"
+          },
+          "at": "2026-12-14T13:14:23.978Z",
+          "response": {
+            "windowId": 420060161,
+            "bounds": {
+              "left": 22,
+              "top": 52,
+              "width": 1200,
+              "height": 717,
+              "windowState": "normal"
+            }
+          }
+        },
+        {
+          "name": "Target.createTarget",
+          "params": {
+            "url": "about:blank",
+            "newWindow": false,
+            "background": false
+          },
+          "at": "2026-12-14T13:14:23.985Z",
+          "response": {
+            "targetId": "75047A0F500EA8A84EE6BDD261C1B839"
+          }
+        },
+        {
+          "name": "Browser.getWindowForTarget",
+          "params": {
+            "targetId": "75047A0F500EA8A84EE6BDD261C1B839"
+          },
+          "at": "2026-12-14T13:14:24.050Z",
+          "response": {
+            "windowId": 420060161,
+            "bounds": {
+              "left": 22,
+              "top": 52,
+              "width": 1200,
+              "height": 717,
+              "windowState": "normal"
+            }
+          }
+        },
+        {
+          "name": "Target.activateTarget",
+          "params": {
+            "targetId": "75047A0F500EA8A84EE6BDD261C1B839"
+          },
+          "at": "2026-12-14T13:14:24.060Z",
+          "response": {}
+        },
+        {
+          "name": "Target.closeTarget",
+          "params": {
+            "targetId": "75047A0F500EA8A84EE6BDD261C1B839"
+          },
+          "at": "2026-12-14T13:14:26.067Z",
+          "response": {
+            "success": true
+          }
+        },
+        {
+          "name": "Target.activateTarget",
+          "params": {
+            "targetId": "7EC28D3FE27FBFB6F7BF75E001557E5E"
+          },
+          "at": "2026-12-14T13:14:26.068Z",
+          "response": {}
+        },
+        {
+          "name": "Target.activateTarget",
+          "params": {
+            "targetId": "7EC28D3FE27FBFB6F7BF75E001557E5E"
+          },
+          "at": "2026-12-14T13:14:26.152Z",
+          "response": {}
+        }
+      ],
+      "observations": [
+        {
+          "label": "initial",
+          "state": {
+            "hidden": false,
+            "visibilityState": "visible",
+            "events": []
+          }
+        },
+        {
+          "label": "wait-hidden",
+          "state": {
+            "hidden": true,
+            "visibilityState": "hidden",
+            "events": [
+              {
+                "hidden": true,
+                "visibilityState": "hidden",
+                "trusted": true,
+                "atMs": 1035.5
+              }
+            ]
+          }
+        },
+        {
+          "label": "held",
+          "state": {
+            "hidden": true,
+            "visibilityState": "hidden",
+            "events": [
+              {
+                "hidden": true,
+                "visibilityState": "hidden",
+                "trusted": true,
+                "atMs": 1035.5
+              }
+            ]
+          }
+        },
+        {
+          "label": "wait-visible",
+          "state": {
+            "hidden": false,
+            "visibilityState": "visible",
+            "events": [
+              {
+                "hidden": true,
+                "visibilityState": "hidden",
+                "trusted": true,
+                "atMs": 1035.5
+              },
+              {
+                "hidden": false,
+                "visibilityState": "visible",
+                "trusted": true,
+                "atMs": 3084.0999999940395
+              }
+            ]
+          }
+        }
+      ],
+      "status": "PASS",
+      "holdMs": 2003.6774580000001,
+      "initial": {
+        "hidden": false,
+        "visibilityState": "visible",
+        "events": []
+      },
+      "held": {
+        "hidden": true,
+        "visibilityState": "hidden",
+        "events": [
+          {
+            "hidden": true,
+            "visibilityState": "hidden",
+            "trusted": true,
+            "atMs": 1035.5
+          }
+        ]
+      },
+      "restored": {
+        "hidden": false,
+        "visibilityState": "visible",
+        "events": [
+          {
+            "hidden": true,
+            "visibilityState": "hidden",
+            "trusted": true,
+            "atMs": 1035.5
+          },
+          {
+            "hidden": false,
+            "visibilityState": "visible",
+            "trusted": true,
+            "atMs": 3084.0999999940395
+          }
+        ]
+      },
+      "cleanup": "PASS"
+    },
+    {
+      "method": "chromium-window-minimize",
+      "durationMs": 2000,
+      "commands": [
+        {
+          "name": "Target.activateTarget",
+          "params": {
+            "targetId": "7EC28D3FE27FBFB6F7BF75E001557E5E"
+          },
+          "at": "2026-12-14T13:14:26.163Z",
+          "response": {}
+        },
+        {
+          "name": "Browser.getWindowForTarget",
+          "params": {
+            "targetId": "7EC28D3FE27FBFB6F7BF75E001557E5E"
+          },
+          "at": "2026-12-14T13:14:26.165Z",
+          "response": {
+            "windowId": 420060161,
+            "bounds": {
+              "left": 22,
+              "top": 52,
+              "width": 1200,
+              "height": 717,
+              "windowState": "normal"
+            }
+          }
+        },
+        {
+          "name": "Browser.setWindowBounds",
+          "params": {
+            "windowId": 420060161,
+            "bounds": {
+              "windowState": "minimized"
+            }
+          },
+          "at": "2026-12-14T13:14:26.167Z",
+          "response": {}
+        },
+        {
+          "name": "Browser.getWindowBounds",
+          "params": {
+            "windowId": 420060161
+          },
+          "at": "2026-12-14T13:14:26.863Z",
+          "response": {
+            "bounds": {
+              "left": 22,
+              "top": 52,
+              "width": 1200,
+              "height": 717,
+              "windowState": "minimized"
+            }
+          }
+        },
+        {
+          "name": "Browser.setWindowBounds",
+          "params": {
+            "windowId": 420060161,
+            "bounds": {
+              "windowState": "normal"
+            }
+          },
+          "at": "2026-12-14T13:14:28.908Z",
+          "response": {}
+        },
+        {
+          "name": "Browser.getWindowBounds",
+          "params": {
+            "windowId": 420060161
+          },
+          "at": "2026-12-14T13:14:28.910Z",
+          "response": {
+            "bounds": {
+              "left": 22,
+              "top": 52,
+              "width": 1200,
+              "height": 717,
+              "windowState": "minimized"
+            }
+          }
+        },
+        {
+          "name": "Browser.getWindowBounds",
+          "params": {
+            "windowId": 420060161
+          },
+          "at": "2026-12-14T13:14:29.012Z",
+          "response": {
+            "bounds": {
+              "left": 22,
+              "top": 52,
+              "width": 1200,
+              "height": 717,
+              "windowState": "normal"
+            }
+          }
+        },
+        {
+          "name": "Target.activateTarget",
+          "params": {
+            "targetId": "7EC28D3FE27FBFB6F7BF75E001557E5E"
+          },
+          "at": "2026-12-14T13:14:29.544Z",
+          "response": {}
+        },
+        {
+          "name": "Target.activateTarget",
+          "params": {
+            "targetId": "7EC28D3FE27FBFB6F7BF75E001557E5E"
+          },
+          "at": "2026-12-14T13:14:29.617Z",
+          "response": {}
+        }
+      ],
+      "observations": [
+        {
+          "label": "initial",
+          "state": {
+            "hidden": false,
+            "visibilityState": "visible",
+            "events": []
+          }
+        },
+        {
+          "label": "wait-hidden",
+          "state": {
+            "hidden": true,
+            "visibilityState": "hidden",
+            "events": [
+              {
+                "hidden": true,
+                "visibilityState": "hidden",
+                "trusted": true,
+                "atMs": 3831.0999999940395
+              }
+            ]
+          }
+        },
+        {
+          "label": "held",
+          "state": {
+            "hidden": true,
+            "visibilityState": "hidden",
+            "events": [
+              {
+                "hidden": true,
+                "visibilityState": "hidden",
+                "trusted": true,
+                "atMs": 3831.0999999940395
+              }
+            ]
+          }
+        },
+        {
+          "label": "wait-visible",
+          "state": {
+            "hidden": false,
+            "visibilityState": "visible",
+            "events": [
+              {
+                "hidden": true,
+                "visibilityState": "hidden",
+                "trusted": true,
+                "atMs": 3831.0999999940395
+              },
+              {
+                "hidden": false,
+                "visibilityState": "visible",
+                "trusted": true,
+                "atMs": 6485.0999999940395
+              }
+            ]
+          }
+        }
+      ],
+      "status": "PASS",
+      "holdMs": 2008.3828750000002,
+      "initial": {
+        "hidden": false,
+        "visibilityState": "visible",
+        "events": []
+      },
+      "held": {
+        "hidden": true,
+        "visibilityState": "hidden",
+        "events": [
+          {
+            "hidden": true,
+            "visibilityState": "hidden",
+            "trusted": true,
+            "atMs": 3831.0999999940395
+          }
+        ]
+      },
+      "restored": {
+        "hidden": false,
+        "visibilityState": "visible",
+        "events": [
+          {
+            "hidden": true,
+            "visibilityState": "hidden",
+            "trusted": true,
+            "atMs": 3831.0999999940395
+          },
+          {
+            "hidden": false,
+            "visibilityState": "visible",
+            "trusted": true,
+            "atMs": 6485.0999999940395
+          }
+        ]
+      },
+      "cleanup": "PASS"
+    }
+  ],
+  "errors": [],
+  "binarySource": "Playwright-distributed Chromium executable only",
+  "launch": {
+    "pid": 8099,
+    "temporaryProfile": true,
+    "playwrightPageInitialization": false,
+    "flags": [
+      "--no-first-run",
+      "--no-default-browser-check",
+      "--disable-background-networking",
+      "--remote-debugging-address=127.0.0.1",
+      "--remote-debugging-port=0",
+      "--user-data-dir=<temporary>",
+      "about:blank"
+    ]
+  },
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/145.0.7632.6",
+    "revision": "@47e20adcc15fc15f01825aa17e570c8f5492ac0f",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "jsVersion": "14.5.201.2"
+  },
+  "cleanup": {
+    "status": "PASS",
+    "exit": {
+      "code": 0,
+      "signal": null
+    },
+    "profileRemoved": true
+  },
+  "finishedAt": "2026-12-14T13:14:29.882Z"
+}

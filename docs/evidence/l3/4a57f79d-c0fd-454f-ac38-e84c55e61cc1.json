@@ -1,0 +1,1152 @@
+{
+  "schemaVersion": 2,
+  "runId": "4a57f79d-c0fd-454f-ac38-e84c55e61cc1",
+  "date": "2026-12-14T02:37:32.027Z",
+  "node": "v24.15.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "url": "http://127.0.0.1:51571/fde-nexus-arena/",
+  "selected": [
+    "chromium:journey",
+    "chromium:storage",
+    "chromium:mobile",
+    "chromium:accessibility",
+    "chromium:native",
+    "chromium:graphics",
+    "firefox:journey",
+    "firefox:storage",
+    "firefox:mobile",
+    "firefox:accessibility",
+    "firefox:native",
+    "webkit:journey",
+    "webkit:storage",
+    "webkit:mobile",
+    "webkit:accessibility",
+    "webkit:native"
+  ],
+  "required": [
+    "chromium:journey",
+    "chromium:storage",
+    "chromium:mobile",
+    "chromium:accessibility",
+    "chromium:native",
+    "chromium:graphics",
+    "firefox:journey",
+    "firefox:storage",
+    "firefox:mobile",
+    "firefox:accessibility",
+    "firefox:native",
+    "webkit:journey",
+    "webkit:storage",
+    "webkit:mobile",
+    "webkit:accessibility",
+    "webkit:native"
+  ],
+  "tooling": {
+    "playwright": "1.58.2",
+    "axeCore": "4.10.3"
+  },
+  "provenance": {
+    "commit": "2db897c2c4403e8385765695349c722ac7ffb928",
+    "tree": "20689181f9d4a76f26fd301843f6d99bf4ac184e",
+    "lockHash": "b8fa9200ca1fbb262c7afc43cdf752c4efb0aef6a6a80bddd7de1cccb6cd0a41",
+    "fingerprint": "23fa4635669a00124008ee89a300e44275dd037f5a490dc64ebca93a8ee1e995",
+    "files": [
+      {
+        "path": "assets/campus-scene-Cq8blwEd.js",
+        "bytes": 17972,
+        "sha256": "7e232ee741a3ba5f53298fa109a919b5e36dcc04fead3be611f4023d6408f047"
+      },
+      {
+        "path": "assets/engine-_Xqm_hVZ.js",
+        "bytes": 1451,
+        "sha256": "91453d9c7868df5b8c00d51d7e8fe3690150232492248fbaf9dbdbb1bce91977"
+      },
+      {
+        "path": "assets/index-BqFfiI8n.css",
+        "bytes": 1755,
+        "sha256": "722f5c848f4fafed6b4ea293825aab54c610240849f91c9a2e80160397784f38"
+      },
+      {
+        "path": "assets/index-Bv0OYky2.js",
+        "bytes": 275232,
+        "sha256": "27f8c1bc319999dffa1bacf6991c50cb1f4f6f196a10b95b9683c6daaea915ce"
+      },
+      {
+        "path": "assets/renderer-BlVnIveJ.js",
+        "bytes": 611207,
+        "sha256": "25c94e6da7262420335c3d4c99152165311f082f9a62aa9f4e65a5853437e5ee"
+      },
+      {
+        "path": "assets/three.core-CobROrEr.js",
+        "bytes": 222005,
+        "sha256": "57fb7e0df8b1a6e590deb2f7e951bdb65b6053e32deba9cbd331dac61986285a"
+      },
+      {
+        "path": "index.html",
+        "bytes": 544,
+        "sha256": "543ba55ef6f9726d9ee6dabe13e97addf9a0db0bfc54eb2eea021ce9053e589b"
+      }
+    ],
+    "verified": true,
+    "finalCommit": "2db897c2c4403e8385765695349c722ac7ffb928",
+    "finalTree": "20689181f9d4a76f26fd301843f6d99bf4ac184e",
+    "finalFingerprint": "23fa4635669a00124008ee89a300e44275dd037f5a490dc64ebca93a8ee1e995"
+  },
+  "results": [
+    {
+      "id": "chromium:journey",
+      "status": "pass",
+      "evidence": {
+        "levels": 37,
+        "checks": 66,
+        "ranks": [
+          "Recruit",
+          "Field Associate",
+          "Deployed Engineer",
+          "Field Lead",
+          "Field CTO"
+        ],
+        "maximumXp": 1585,
+        "replays": 3,
+        "fixtureProgress": false
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 120038
+    },
+    {
+      "id": "chromium:storage",
+      "status": "pass",
+      "evidence": {
+        "reload": true,
+        "corruptBackup": true,
+        "storageDenied": true,
+        "quotaFailure": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 36669
+    },
+    {
+      "id": "chromium:mobile",
+      "status": "pass",
+      "evidence": {
+        "viewports": [
+          "390x844",
+          "844x390",
+          "320x568"
+        ],
+        "touch": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 5513
+    },
+    {
+      "id": "chromium:accessibility",
+      "status": "pass",
+      "evidence": {
+        "scans": [
+          {
+            "name": "welcome",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "map-system",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-light",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "question-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "wrong-answer-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "correct-answer-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "completed-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      "h3"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".big-stars > .stars[aria-hidden=\"true\"]"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".big-stars > .stars[aria-hidden=\"true\"] > .off"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".done > p:nth-child(3)"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".off"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-light-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".off"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "controlContrast": [
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(61, 44, 107)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none",
+            "ratio": 11.857706438357726
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(45, 36, 88)",
+            "image": "none",
+            "ratio": 11.515675665399352
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".big-stars .stars",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "#4a3a14",
+            "ratio": 7.737592409518014
+          },
+          {
+            "selector": ".big-stars .stars",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "#6a4c12",
+            "ratio": 5.555460293031415
+          },
+          {
+            "selector": ".lvl.cleared .num",
+            "fg": "rgb(99, 50, 0)",
+            "bg": "rgb(255, 204, 85)",
+            "image": "none",
+            "ratio": 7.056839630642981
+          },
+          {
+            "selector": ".lvl.cleared .stars",
+            "state": "dark",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(45, 36, 88)",
+            "shape": "★☆☆",
+            "decorative": "true",
+            "label": "Level 1: What a Forward Deployed Engineer actually does. Cleared with 1 of 3 stars",
+            "off": "rgb(255, 210, 122)",
+            "ratio": 9.802785115139525
+          },
+          {
+            "selector": ".lvl.cleared .stars",
+            "state": "light",
+            "fg": "rgb(139, 73, 0)",
+            "bg": "rgb(255, 255, 255)",
+            "shape": "★☆☆",
+            "decorative": "true",
+            "label": "Level 1: What a Forward Deployed Engineer actually does. Cleared with 1 of 3 stars",
+            "off": "rgb(139, 73, 0)",
+            "ratio": 6.883415777457035
+          }
+        ],
+        "keyboardStates": [
+          {
+            "name": "light-intro",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0
+          },
+          {
+            "name": "dark-intro",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0
+          },
+          {
+            "name": "dark-question",
+            "controls": 6,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 240,
+            "escapes": 0
+          },
+          {
+            "name": "dark-wrong-answer",
+            "controls": 5,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 200,
+            "escapes": 0
+          },
+          {
+            "name": "dark-correct-answer",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0
+          },
+          {
+            "name": "dark-completed",
+            "controls": 4,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 160,
+            "escapes": 0
+          },
+          {
+            "name": "dark-table",
+            "controls": 4,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 160,
+            "escapes": 0
+          }
+        ],
+        "motion": [
+          {
+            "name": "os-reduced-welcome",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          },
+          {
+            "name": "os-normal-map",
+            "reduced": false,
+            "animation": "pop",
+            "avatar": "bob",
+            "transition": "0.08s, 0.08s"
+          },
+          {
+            "name": "user-reduced-map",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          },
+          {
+            "name": "user-normal-map",
+            "reduced": false,
+            "animation": "pop",
+            "avatar": "bob",
+            "transition": "0.08s, 0.08s"
+          },
+          {
+            "name": "os-reduced-map",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          }
+        ],
+        "zoom": [
+          {
+            "name": "light-lesson",
+            "viewport": [
+              720,
+              450
+            ],
+            "proxyOnly": true,
+            "logHeight": 241,
+            "controlsBottom": 417,
+            "viewportHeight": 450
+          },
+          {
+            "name": "dark-lesson",
+            "viewport": [
+              720,
+              450
+            ],
+            "proxyOnly": true,
+            "logHeight": 241,
+            "controlsBottom": 417,
+            "viewportHeight": 450
+          }
+        ],
+        "keyboardOnboarding": true,
+        "focusRestoration": true,
+        "manualScreenReader": "PENDING",
+        "actualBrowserZoom200": "PENDING",
+        "violations": 0,
+        "incomplete": 8,
+        "pass": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 22021
+    },
+    {
+      "id": "chromium:native",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGL 2",
+        "productionSubdirectory": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 13953
+    },
+    {
+      "id": "chromium:graphics",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGL 2",
+        "realBuildingPick": true,
+        "realLevelPick": true,
+        "cameraZoom": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 9751
+    },
+    {
+      "id": "firefox:journey",
+      "status": "pass",
+      "evidence": {
+        "levels": 37,
+        "checks": 66,
+        "ranks": [
+          "Recruit",
+          "Field Associate",
+          "Deployed Engineer",
+          "Field Lead",
+          "Field CTO"
+        ],
+        "maximumXp": 1585,
+        "replays": 3,
+        "fixtureProgress": false
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 26374
+    },
+    {
+      "id": "firefox:storage",
+      "status": "pass",
+      "evidence": {
+        "reload": true,
+        "corruptBackup": true,
+        "storageDenied": true,
+        "quotaFailure": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 4118
+    },
+    {
+      "id": "firefox:mobile",
+      "status": "pass",
+      "evidence": {
+        "viewports": [
+          "390x844",
+          "844x390",
+          "320x568"
+        ],
+        "touch": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 1633
+    },
+    {
+      "id": "firefox:accessibility",
+      "status": "pass",
+      "evidence": {
+        "scans": [
+          {
+            "name": "welcome",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "map-system",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-light",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "question-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "wrong-answer-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "correct-answer-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "completed-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".close-level"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      "h3"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".big-stars > .stars[aria-hidden=\"true\"]"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".big-stars > .stars[aria-hidden=\"true\"] > .off"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".done > p:nth-child(3)"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".off"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-light-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ],
+                  [
+                    [
+                      "fde-journey",
+                      ".off"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "controlContrast": [
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(61, 44, 107)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none",
+            "ratio": 11.857706438357726
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(45, 36, 88)",
+            "image": "none",
+            "ratio": 11.515675665399352
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".big-stars .stars",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "#4a3a14",
+            "ratio": 7.737592409518014
+          },
+          {
+            "selector": ".big-stars .stars",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "#6a4c12",
+            "ratio": 5.555460293031415
+          },
+          {
+            "selector": ".lvl.cleared .num",
+            "fg": "rgb(99, 50, 0)",
+            "bg": "rgb(255, 204, 85)",
+            "image": "none",
+            "ratio": 7.056839630642981
+          },
+          {
+            "selector": ".lvl.cleared .stars",
+            "state": "dark",
+            "fg": "rgb(255, 210, 122)",
+            "bg": "rgb(45, 36, 88)",
+            "shape": "★☆☆",
+            "decorative": "true",
+            "label": "Level 1: What a Forward Deployed Engineer actually does. Cleared with 1 of 3 stars",
+            "off": "rgb(255, 210, 122)",
+            "ratio": 9.802785115139525
+          },
+          {
+            "selector": ".lvl.cleared .stars",
+            "state": "light",
+            "fg": "rgb(139, 73, 0)",
+            "bg": "rgb(255, 255, 255)",
+            "shape": "★☆☆",
+            "decorative": "true",
+            "label": "Level 1: What a Forward Deployed Engineer actually does. Cleared with 1 of 3 stars",
+            "off": "rgb(139, 73, 0)",
+            "ratio": 6.883415777457035
+          }
+        ],
+        "keyboardStates": [
+          {
+            "name": "light-intro",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0
+          },
+          {
+            "name": "dark-intro",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0
+          },
+          {
+            "name": "dark-question",
+            "controls": 6,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 240,
+            "escapes": 0
+          },
+          {
+            "name": "dark-wrong-answer",
+            "controls": 5,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 200,
+            "escapes": 0
+          },
+          {
+            "name": "dark-correct-answer",
+            "controls": 3,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 120,
+            "escapes": 0
+          },
+          {
+            "name": "dark-completed",
+            "controls": 4,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 160,
+            "escapes": 0
+          },
+          {
+            "name": "dark-table",
+            "controls": 4,
+            "forwardCycles": 20,
+            "reverseCycles": 20,
+            "keyPresses": 160,
+            "escapes": 0
+          }
+        ],
+        "motion": [
+          {
+            "name": "os-reduced-welcome",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          },
+          {
+            "name": "os-normal-map",
+            "reduced": false,
+            "animation": "pop",
+            "avatar": "bob",
+            "transition": "0.08s, 0.08s"
+          },
+          {
+            "name": "user-reduced-map",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          },
+          {
+            "name": "user-normal-map",
+            "reduced": false,
+            "animation": "pop",
+            "avatar": "bob",
+            "transition": "0.08s, 0.08s"
+          },
+          {
+            "name": "os-reduced-map",
+            "reduced": true,
+            "animation": "none",
+            "avatar": "none",
+            "transition": "0s"
+          }
+        ],
+        "zoom": [
+          {
+            "name": "light-lesson",
+            "viewport": [
+              720,
+              450
+            ],
+            "proxyOnly": true,
+            "logHeight": 239,
+            "controlsBottom": 417,
+            "viewportHeight": 450
+          },
+          {
+            "name": "dark-lesson",
+            "viewport": [
+              720,
+              450
+            ],
+            "proxyOnly": true,
+            "logHeight": 239,
+            "controlsBottom": 417,
+            "viewportHeight": 450
+          }
+        ],
+        "keyboardOnboarding": true,
+        "focusRestoration": true,
+        "manualScreenReader": "PENDING",
+        "actualBrowserZoom200": "PENDING",
+        "violations": 0,
+        "incomplete": 8,
+        "pass": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 2934
+    },
+    {
+      "id": "firefox:native",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGPU",
+        "productionSubdirectory": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 1417
+    },
+    {
+      "id": "webkit:journey",
+      "status": "pass",
+      "evidence": {
+        "levels": 37,
+        "checks": 66,
+        "ranks": [
+          "Recruit",
+          "Field Associate",
+          "Deployed Engineer",
+          "Field Lead",
+          "Field CTO"
+        ],
+        "maximumXp": 1585,
+        "replays": 3,
+        "fixtureProgress": false
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 16388
+    },
+    {
+      "id": "webkit:storage",
+      "status": "pass",
+      "evidence": {
+        "reload": true,
+        "corruptBackup": true,
+        "storageDenied": true,
+        "quotaFailure": true
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 2659
+    },
+    {
+      "id": "webkit:mobile",
+      "status": "pass",
+      "evidence": {
+        "viewports": [
+          "390x844",
+          "844x390",
+          "320x568"
+        ],
+        "touch": true
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 981
+    },
+    {
+      "id": "webkit:accessibility",
+      "status": "fail",
+      "error": "AssertionError [ERR_ASSERTION]: dark-intro focus indicator missing\n    at tabCycles (file:///REDACTED_WORKTREE/scripts/release-regression.mjs:249:16)\n    at async Object.accessibility (file:///REDACTED_WORKTREE/scripts/release-regression.mjs:328:5)\n    at async file:///REDACTED_WORKTREE/scripts/release-regression.mjs:435:28",
+      "elapsedMs": 809
+    },
+    {
+      "id": "webkit:native",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGL 2",
+        "productionSubdirectory": true
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 2171
+    }
+  ],
+  "setupErrors": [],
+  "state": "complete",
+  "verdict": {
+    "status": "NOT_CERTIFIED",
+    "missing": [],
+    "failed": [
+      "webkit:accessibility"
+    ],
+    "issues": []
+  }
+}

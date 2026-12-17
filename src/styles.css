@@ -1,0 +1,75 @@
+/* Light theme (default): sunny campus colours. Dark theme: the same campus at night. */
+:root {
+  --font: ui-rounded, "Nunito", "Varela Round", "Segoe UI", system-ui, sans-serif;
+  --ink: #3d2c6b;
+  --heading: #5b3fc4;
+  --muted: #6c5c91;
+  --eyebrow: #a84d00;
+  --panel: #fffaf0;
+  --panel-edge: #ffffff;
+  --surface: #ffffff;
+  --soft: #efe8ff;
+  --soft-ink: #5637b8;
+  --line: #eadcff;
+  --rule: #f3e7cc;
+  --accent: #3fb82c;
+  --glow: #8b6cf0;
+  --card-accent: #effce9;
+  --card-amber: #fff5dc;
+  --card-blue: #eaf6ff;
+  --card-red: #ffeef0;
+  --card-check: #fff6cf;
+  --card-good: #eaffdf;
+  --done-a: #fff7d6;
+  --done-b: #ffe7a0;
+  --star-off: #eadfca;
+  --primary-fill: #86e866;
+  --primary-ink: #173b13;
+  --open-fill: #ff7a8a;
+  --open-ink: #651429;
+  --cleared-fill: #ffcc55;
+  --cleared-ink: #633200;
+  --cleared-text: #8b4900;
+  --focus-ring: #3d2c6b;
+  --error-ink: #a5233c;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --ink: #ece6ff;
+  --heading: #cdbcff;
+  --muted: #c1b6eb;
+  --eyebrow: #ffb35c;
+  --panel: #221a45;
+  --panel-edge: #3a2f70;
+  --surface: #2d2458;
+  --soft: #3a2f70;
+  --soft-ink: #d7caff;
+  --line: #4d3f8c;
+  --rule: #3d3270;
+  --accent: #5fd84a;
+  --glow: #a68bff;
+  --card-accent: #1f3b2c;
+  --card-amber: #3e321f;
+  --card-blue: #1d3352;
+  --card-red: #4a2334;
+  --card-check: #463a1a;
+  --card-good: #1f4a2b;
+  --done-a: #4a3a14;
+  --done-b: #6a4c12;
+  --star-off: #4a3d6b;
+  --cleared-text: #ffd27a;
+  --focus-ring: #ece6ff;
+  --error-ink: #ff9bad;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #8fd6ff; overflow: hidden; }
+:root[data-theme="dark"] body { background: #1a1438; }
+#scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+body[data-rendering="fallback"] #scene { display: none; }
+body[data-rendering="fallback"] {
+  background: linear-gradient(#4fb8ff, #bdeaff 55%, #86d84e 55%, #6cc23c);
+}
+:root[data-theme="dark"] body[data-rendering="fallback"] {
+  background: linear-gradient(#141b3d, #3b2f7a 55%, #2f5a2a 55%, #23461f);
+}

@@ -1,0 +1,37 @@
+{
+  "name": "fde-arena",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "content": "node scripts/build-content.ts",
+    "content:check": "node scripts/build-content.ts --check",
+    "test:release:model": "node --test scripts/release-regression-model.test.mjs scripts/release-provenance.test.mjs scripts/release-ui-checks.test.mjs scripts/release-focus.test.mjs scripts/release-focus-indicator.test.mjs",
+    "test:release": "node scripts/release-regression.mjs",
+    "test:performance": "node --test scripts/performance-model.test.mjs scripts/performance-reliability.test.mjs scripts/performance-visibility.test.mjs scripts/native-visibility-probe.test.mjs scripts/native-application.test.mjs",
+    "benchmark:device": "node scripts/performance-benchmark.mjs",
+    "benchmark:native-visibility": "node scripts/native-visibility-probe.mjs",
+    "postbuild": "node scripts/publication-notices.mjs"
+  },
+  "dependencies": {
+    "lit": "3.3.3",
+    "three": "0.187.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/three": "0.187.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  },
+  "license": "MIT"
+}

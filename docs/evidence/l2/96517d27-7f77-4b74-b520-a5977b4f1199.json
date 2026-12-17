@@ -1,0 +1,739 @@
+{
+  "schemaVersion": 2,
+  "runId": "96517d27-7f77-4b74-b520-a5977b4f1199",
+  "date": "2026-12-14T02:05:14.105Z",
+  "node": "v24.15.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "url": "http://127.0.0.1:60068/fde-nexus-arena/",
+  "selected": [
+    "chromium:journey",
+    "chromium:storage",
+    "chromium:mobile",
+    "chromium:accessibility",
+    "chromium:native",
+    "chromium:graphics",
+    "firefox:journey",
+    "firefox:storage",
+    "firefox:mobile",
+    "firefox:accessibility",
+    "firefox:native",
+    "webkit:journey",
+    "webkit:storage",
+    "webkit:mobile",
+    "webkit:accessibility",
+    "webkit:native"
+  ],
+  "required": [
+    "chromium:journey",
+    "chromium:storage",
+    "chromium:mobile",
+    "chromium:accessibility",
+    "chromium:native",
+    "chromium:graphics",
+    "firefox:journey",
+    "firefox:storage",
+    "firefox:mobile",
+    "firefox:accessibility",
+    "firefox:native",
+    "webkit:journey",
+    "webkit:storage",
+    "webkit:mobile",
+    "webkit:accessibility",
+    "webkit:native"
+  ],
+  "tooling": {
+    "playwright": "1.58.2",
+    "axeCore": "4.10.3"
+  },
+  "provenance": {
+    "commit": "b3d3457539fa56ab9eeb780dc5aa572b0459e6f7",
+    "tree": "0484c0aa7a612360f69c29920c2afbf57a534da0",
+    "lockHash": "b8fa9200ca1fbb262c7afc43cdf752c4efb0aef6a6a80bddd7de1cccb6cd0a41",
+    "fingerprint": "cd198546fe5190b65776b9a7e1add4d8edfb409028753f9d088ed6ffe3113534",
+    "files": [
+      {
+        "path": "assets/campus-scene-Cr3plWZy.js",
+        "bytes": 17972,
+        "sha256": "fc74f9153d1ddd2c259bb508cbb8ef316b2b1b7166d54e55a0bafca5d7259263"
+      },
+      {
+        "path": "assets/engine-_Xqm_hVZ.js",
+        "bytes": 1451,
+        "sha256": "91453d9c7868df5b8c00d51d7e8fe3690150232492248fbaf9dbdbb1bce91977"
+      },
+      {
+        "path": "assets/index-B5zwZiw3.js",
+        "bytes": 272062,
+        "sha256": "6b42abbff0d777649f7955ff8ff072027af8d03744390b33a29ab3a477b78c0a"
+      },
+      {
+        "path": "assets/index-N5bHVS7t.css",
+        "bytes": 1673,
+        "sha256": "af5204a3e2165bf31725538cb083ba43506efbb3541bee06705eeda3d17a7391"
+      },
+      {
+        "path": "assets/renderer-BlVnIveJ.js",
+        "bytes": 611207,
+        "sha256": "25c94e6da7262420335c3d4c99152165311f082f9a62aa9f4e65a5853437e5ee"
+      },
+      {
+        "path": "assets/three.core-CobROrEr.js",
+        "bytes": 222005,
+        "sha256": "57fb7e0df8b1a6e590deb2f7e951bdb65b6053e32deba9cbd331dac61986285a"
+      },
+      {
+        "path": "index.html",
+        "bytes": 544,
+        "sha256": "a406268ad60e6ec11c889b7896a0b31531f4779f6ee640a71370ffdf82664b8f"
+      }
+    ],
+    "verified": true,
+    "finalCommit": "b3d3457539fa56ab9eeb780dc5aa572b0459e6f7",
+    "finalTree": "0484c0aa7a612360f69c29920c2afbf57a534da0",
+    "finalFingerprint": "cd198546fe5190b65776b9a7e1add4d8edfb409028753f9d088ed6ffe3113534"
+  },
+  "results": [
+    {
+      "id": "chromium:journey",
+      "status": "pass",
+      "evidence": {
+        "levels": 37,
+        "checks": 66,
+        "ranks": [
+          "Recruit",
+          "Field Associate",
+          "Deployed Engineer",
+          "Field Lead",
+          "Field CTO"
+        ],
+        "maximumXp": 1585,
+        "replays": 3,
+        "fixtureProgress": false
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 50601
+    },
+    {
+      "id": "chromium:storage",
+      "status": "pass",
+      "evidence": {
+        "reload": true,
+        "corruptBackup": true,
+        "storageDenied": true,
+        "quotaFailure": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 5350
+    },
+    {
+      "id": "chromium:mobile",
+      "status": "pass",
+      "evidence": {
+        "viewports": [
+          "390x844",
+          "844x390",
+          "320x568"
+        ],
+        "touch": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 1988
+    },
+    {
+      "id": "chromium:accessibility",
+      "status": "pass",
+      "evidence": {
+        "scans": [
+          {
+            "name": "welcome",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "map-system",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-light",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      "button[aria-label=\"Close level\"]"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      "button[aria-label=\"Close level\"]"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "controlContrast": [
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(61, 44, 107)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none",
+            "ratio": 11.857706438357726
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(45, 36, 88)",
+            "image": "none",
+            "ratio": 11.515675665399352
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.cleared .num",
+            "fg": "rgb(99, 50, 0)",
+            "bg": "rgb(255, 204, 85)",
+            "image": "none",
+            "ratio": 7.056839630642981
+          }
+        ],
+        "violations": 0,
+        "incomplete": 3,
+        "pass": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 2477
+    },
+    {
+      "id": "chromium:native",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGL 2",
+        "productionSubdirectory": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 7271
+    },
+    {
+      "id": "chromium:graphics",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGL 2",
+        "realBuildingPick": true,
+        "realLevelPick": true,
+        "cameraZoom": true
+      },
+      "browserVersion": "145.0.7632.6",
+      "elapsedMs": 7532
+    },
+    {
+      "id": "firefox:journey",
+      "status": "pass",
+      "evidence": {
+        "levels": 37,
+        "checks": 66,
+        "ranks": [
+          "Recruit",
+          "Field Associate",
+          "Deployed Engineer",
+          "Field Lead",
+          "Field CTO"
+        ],
+        "maximumXp": 1585,
+        "replays": 3,
+        "fixtureProgress": false
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 35171
+    },
+    {
+      "id": "firefox:storage",
+      "status": "pass",
+      "evidence": {
+        "reload": true,
+        "corruptBackup": true,
+        "storageDenied": true,
+        "quotaFailure": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 5312
+    },
+    {
+      "id": "firefox:mobile",
+      "status": "pass",
+      "evidence": {
+        "viewports": [
+          "390x844",
+          "844x390",
+          "320x568"
+        ],
+        "touch": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 2158
+    },
+    {
+      "id": "firefox:accessibility",
+      "status": "pass",
+      "evidence": {
+        "scans": [
+          {
+            "name": "welcome",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "map-system",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-light",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      "button[aria-label=\"Close level\"]"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      "button[aria-label=\"Close level\"]"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "controlContrast": [
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(61, 44, 107)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none",
+            "ratio": 11.857706438357726
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(45, 36, 88)",
+            "image": "none",
+            "ratio": 11.515675665399352
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.cleared .num",
+            "fg": "rgb(99, 50, 0)",
+            "bg": "rgb(255, 204, 85)",
+            "image": "none",
+            "ratio": 7.056839630642981
+          }
+        ],
+        "violations": 0,
+        "incomplete": 3,
+        "pass": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 2016
+    },
+    {
+      "id": "firefox:native",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGPU",
+        "productionSubdirectory": true
+      },
+      "browserVersion": "146.0.1",
+      "elapsedMs": 1671
+    },
+    {
+      "id": "webkit:journey",
+      "status": "pass",
+      "evidence": {
+        "levels": 37,
+        "checks": 66,
+        "ranks": [
+          "Recruit",
+          "Field Associate",
+          "Deployed Engineer",
+          "Field Lead",
+          "Field CTO"
+        ],
+        "maximumXp": 1585,
+        "replays": 3,
+        "fixtureProgress": false
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 23472
+    },
+    {
+      "id": "webkit:storage",
+      "status": "pass",
+      "evidence": {
+        "reload": true,
+        "corruptBackup": true,
+        "storageDenied": true,
+        "quotaFailure": true
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 3973
+    },
+    {
+      "id": "webkit:mobile",
+      "status": "pass",
+      "evidence": {
+        "viewports": [
+          "390x844",
+          "844x390",
+          "320x568"
+        ],
+        "touch": true
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 1417
+    },
+    {
+      "id": "webkit:accessibility",
+      "status": "pass",
+      "evidence": {
+        "scans": [
+          {
+            "name": "welcome",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "map-system",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-light",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      "button[aria-label=\"Close level\"]"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark",
+            "violations": [],
+            "incomplete": []
+          },
+          {
+            "name": "lesson-dark",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      "button[aria-label=\"Close level\"]"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "map-dark-after-clear",
+            "violations": [],
+            "incomplete": [
+              {
+                "id": "color-contrast",
+                "nodes": [
+                  [
+                    [
+                      "fde-journey",
+                      ".stars"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "controlContrast": [
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(61, 44, 107)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none",
+            "ratio": 11.857706438357726
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": "button.primary",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.open .num",
+            "fg": "rgb(101, 20, 41)",
+            "bg": "rgb(255, 122, 138)",
+            "image": "none",
+            "ratio": 4.985582475963271
+          },
+          {
+            "selector": "button[aria-label=\"Close level\"]",
+            "fg": "rgb(236, 230, 255)",
+            "bg": "rgb(45, 36, 88)",
+            "image": "none",
+            "ratio": 11.515675665399352
+          },
+          {
+            "selector": ".level button.primary[data-autofocus]",
+            "fg": "rgb(23, 59, 19)",
+            "bg": "rgb(134, 232, 102)",
+            "image": "none",
+            "ratio": 8.225440230108166
+          },
+          {
+            "selector": ".lvl.cleared .num",
+            "fg": "rgb(99, 50, 0)",
+            "bg": "rgb(255, 204, 85)",
+            "image": "none",
+            "ratio": 7.056839630642981
+          }
+        ],
+        "violations": 0,
+        "incomplete": 3,
+        "pass": true
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 1558
+    },
+    {
+      "id": "webkit:native",
+      "status": "pass",
+      "evidence": {
+        "backend": "WebGL 2",
+        "productionSubdirectory": true
+      },
+      "browserVersion": "26.0",
+      "elapsedMs": 2441
+    }
+  ],
+  "setupErrors": [],
+  "state": "complete",
+  "verdict": {
+    "status": "PASS",
+    "missing": [],
+    "failed": [],
+    "issues": []
+  }
+}
