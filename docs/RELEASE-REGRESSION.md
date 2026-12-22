@@ -51,7 +51,7 @@ Axe violations fail the accessibility scenario and are captured with node target
 
 ## Evidence at implementation
 
-- Existing L1 CI: [run 49185374668](https://github.com/AnkitParekh007/fde-nexus-arena/actions/runs/49185374668), 29/29 tests, build, Chromium smoke passed on the baseline only.
+- Existing L1 CI: [run 49185374668](https://github.com/ankit-parekh-io/fde-nexus-arena/actions/runs/49185374668), 29/29 tests, build, Chromium smoke passed on the baseline only.
 - L2 model: 3 test callbacks and 240 assertions passed in an isolated JavaScript environment using the exact model/test callback source, full committed curriculum and a substitute assertion adapter. This is not native Node test-runner output.
 - L2 script bodies parsed successfully after removing module imports/exports and substituting import.meta.url.
 - Native node:test, npm build and Playwright/axe matrix: NOT RUN in the implementation environment; GitHub DNS unavailable, Node 22.16 below project minimum, Playwright/axe/Vite absent. Existing CI does not execute this new suite.
@@ -59,7 +59,7 @@ Axe violations fail the accessibility scenario and are captured with node target
 
 ## L2.1 verification evidence
 
-- Merged L2 baseline `a66a8c0`: [CI run 49187191668](https://github.com/AnkitParekh007/fde-nexus-arena/actions/runs/49187191668) completed successfully. Logs confirm 29/29 existing unit tests, typecheck/build, curriculum consistency and Chromium smoke passed; npm reported zero vulnerabilities at that run. These are baseline results, not L2.1 browser results.
+- Merged L2 baseline `a66a8c0`: [CI run 49187191668](https://github.com/ankit-parekh-io/fde-nexus-arena/actions/runs/49187191668) completed successfully. Logs confirm 29/29 existing unit tests, typecheck/build, curriculum consistency and Chromium smoke passed; npm reported zero vulnerabilities at that run. These are baseline results, not L2.1 browser results.
 - L2.1 model: 8 test callbacks and 277 assertions passed using candidate source, full committed curriculum JSON and an isolated JavaScript assertion adapter. This is not native Node test-runner output.
 - L2.1 provenance: 5/5 native `node --test` tests passed on Node 22.16, with both provenance files independently verified against their Git blob hashes. Includes actual offline npm ci/build in a temporary committed dependency-free fixture, stale checkout dist exclusion, ignored .env exclusion, content mutation, symlink rejection, clean Git state and commit/tree/fingerprint changes.
 - Five JavaScript module bodies parsed successfully after module-wrapper adaptation. Full project fresh build and 16-scenario Playwright/axe execution remain unverified (local Node below required 22.18 and project dependencies unavailable). No browser certification claimed.
@@ -85,7 +85,7 @@ Four new native Node tests passed on Node 22.16. Exact helper, test and styleshe
 
 ## L2.4 final certification (supersedes historical pending results)
 
-The owner executed the complete matrix on `b3d3457539fa56ab9eeb780dc5aa572b0459e6f7` using the documented Node 24.15.0 workaround. [Archived report](evidence/l2/96517d27-7f77-4b74-b520-a5977b4f1199.json): 16/16 PASS, verified commit/tree/fingerprint, no failed/missing scenarios or setup/gate issues. All 18 axe scans reported zero detected violations, 30 computed control checks passed; nine incomplete rule instances remain manual review (close glyph and stars). Existing merged-main CI [49195404085](https://github.com/AnkitParekh007/fde-nexus-arena/actions/runs/49195404085) passed. Certification is scoped to the tested commit, not future changes or full WCAG compliance. See [L3 baseline and acceptance protocol](L3-PERFORMANCE-BASELINE.md).
+The owner executed the complete matrix on `b3d3457539fa56ab9eeb780dc5aa572b0459e6f7` using the documented Node 24.15.0 workaround. [Archived report](evidence/l2/96517d27-7f77-4b74-b520-a5977b4f1199.json): 16/16 PASS, verified commit/tree/fingerprint, no failed/missing scenarios or setup/gate issues. All 18 axe scans reported zero detected violations, 30 computed control checks passed; nine incomplete rule instances remain manual review (close glyph and stars). Existing merged-main CI [49195404085](https://github.com/ankit-parekh-io/fde-nexus-arena/actions/runs/49195404085) passed. Certification is scoped to the tested commit, not future changes or full WCAG compliance. See [L3 baseline and acceptance protocol](L3-PERFORMANCE-BASELINE.md).
 
 
 ## L3.1 keyboard and accessibility candidate

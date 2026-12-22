@@ -10,7 +10,7 @@ Learn the skills of a Forward Deployed Engineer on a 3D tech campus with Dex, yo
 
 [Explore the curriculum](#-the-campus) · [Run locally](#-quick-start) · [Project status](docs/status/LEAN-CHECKPOINT.md)
 
-[![CI](https://github.com/AnkitParekh007/fde-nexus-arena/actions/workflows/ci.yml/badge.svg)](https://github.com/AnkitParekh007/fde-nexus-arena/actions/workflows/ci.yml)
+[![CI](https://github.com/ankit-parekh-io/fde-nexus-arena/actions/workflows/ci.yml/badge.svg)](https://github.com/ankit-parekh-io/fde-nexus-arena/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-r187-000000?logo=threedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)
@@ -20,7 +20,7 @@ Learn the skills of a Forward Deployed Engineer on a 3D tech campus with Dex, yo
 
 </div>
 
-FDE Nexus Arena turns the [FDE Nexus learning guide](https://ankitparekh007.github.io/fde-nexus/) into a browser game. Every building on the campus is a section of the guide. Every level is a lesson that **Dex**, your tutor, teaches step by step in chat, with quick checks along the way. Clear a level to unlock the next, earn stars and XP, and climb from Recruit to Field CTO.
+FDE Nexus Arena turns the [FDE Nexus learning guide](https://ankit-parekh-io.github.io/fde-nexus/) into a browser game. Every building on the campus is a section of the guide. Every level is a lesson that **Dex**, your tutor, teaches step by step in chat, with quick checks along the way. Clear a level to unlock the next, earn stars and XP, and climb from Recruit to Field CTO.
 
 **Who is it for?** Software engineers exploring forward deployment, applied AI engineers, solutions engineers and learners who want to practice the technical and customer-facing skills of the role. It is a learning tool, not an employer-endorsed interview simulator or a professional certification.
 
@@ -170,7 +170,7 @@ Then open http://localhost:5173/.
 
 For the opt-in public-release regression suite (three browser engines, full curriculum journey, storage faults, accessibility and subdirectory hosting), see [Release regression](docs/RELEASE-REGRESSION.md). Selected release-review branches run the full suite in CI; ordinary CI runs the smoke suite.
 
-The content scripts look for the learning repo in a sibling folder named `forward-deployed-engerring-learning`, or wherever `FDE_LEARNING_DIR` points. The `?debug` parameter exposes local regression instrumentation, not a security boundary.
+The content scripts look for the learning repo in a sibling folder named `fde-nexus`, or wherever `FDE_LEARNING_DIR` points. The `?debug` parameter exposes local regression instrumentation, not a security boundary.
 
 ## 🧱 Tech stack
 

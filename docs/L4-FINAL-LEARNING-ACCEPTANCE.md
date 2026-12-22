@@ -10,31 +10,31 @@ Base d19d6c9ebbdf5e1783e319c0323bd761a6a03688. Scope: 37 playable lessons and 66
 
 | Level | Source guide at reviewed upstream commit | Sections |
 |---|---|---:|
-| sw1 | [SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md) | 2 |
-| sw2 | [SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md) | 1 |
-| sw3 | [SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md) | 2 |
-| sw4 | [SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md) | 2 |
-| sw5 | [SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md) | 3 |
-| da1 | [ENTERPRISE_DATA_AND_INTEGRATION.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/ENTERPRISE_DATA_AND_INTEGRATION.md) | 2 |
-| da2 | [ENTERPRISE_DATA_AND_INTEGRATION.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/ENTERPRISE_DATA_AND_INTEGRATION.md) | 2 |
-| da3 | [ENTERPRISE_DATA_AND_INTEGRATION.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/ENTERPRISE_DATA_AND_INTEGRATION.md) | 2 |
-| da4 | [APPLIED_AI_IN_ENTERPRISE.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/APPLIED_AI_IN_ENTERPRISE.md) | 2 |
-| da5 | [APPLIED_AI_IN_ENTERPRISE.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/APPLIED_AI_IN_ENTERPRISE.md) | 3 |
-| se1 | [AIRGAP_SECURITY_AND_NETWORKING.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/AIRGAP_SECURITY_AND_NETWORKING.md) | 2 |
-| se2 | [AIRGAP_SECURITY_AND_NETWORKING.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/AIRGAP_SECURITY_AND_NETWORKING.md) | 1 |
-| se3 | [AIRGAP_SECURITY_AND_NETWORKING.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/AIRGAP_SECURITY_AND_NETWORKING.md) | 2 |
-| se4 | [CLOUD_DEPLOYMENT_AND_OPERATIONS.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/CLOUD_DEPLOYMENT_AND_OPERATIONS.md) | 2 |
-| se5 | [CLOUD_DEPLOYMENT_AND_OPERATIONS.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/CLOUD_DEPLOYMENT_AND_OPERATIONS.md) | 3 |
-| de1 | [DECOMPOSITION_PLAYBOOK.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/DECOMPOSITION_PLAYBOOK.md) | 2 |
-| de2 | [DECOMPOSITION_PLAYBOOK.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/DECOMPOSITION_PLAYBOOK.md) | 3 |
-| de3 | [DECOMPOSITION_PLAYBOOK.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/DECOMPOSITION_PLAYBOOK.md) | 3 |
-| de4 | [DECOMPOSITION_PLAYBOOK.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/DECOMPOSITION_PLAYBOOK.md) | 1 |
-| de5 | [DECOMPOSITION_PLAYBOOK.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/DECOMPOSITION_PLAYBOOK.md) | 1 |
-| cl1 | [CLIENT_DIPLOMACY_AND_SURVIVAL.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/CLIENT_DIPLOMACY_AND_SURVIVAL.md) | 2 |
-| cl2 | [CLIENT_DIPLOMACY_AND_SURVIVAL.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/CLIENT_DIPLOMACY_AND_SURVIVAL.md) | 1 |
-| cl3 | [CLIENT_DIPLOMACY_AND_SURVIVAL.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/CLIENT_DIPLOMACY_AND_SURVIVAL.md) | 1 |
-| cl4 | [BUSINESS_ACUMEN_AND_DOMAINS.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/BUSINESS_ACUMEN_AND_DOMAINS.md) | 2 |
-| cl5 | [BUSINESS_ACUMEN_AND_DOMAINS.md](https://github.com/AnkitParekh007/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/BUSINESS_ACUMEN_AND_DOMAINS.md) | 2 |
+| sw1 | [SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md) | 2 |
+| sw2 | [SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md) | 1 |
+| sw3 | [SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md) | 2 |
+| sw4 | [SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md) | 2 |
+| sw5 | [SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/SOFTWARE_FUNDAMENTALS_AND_VELOCITY.md) | 3 |
+| da1 | [ENTERPRISE_DATA_AND_INTEGRATION.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/ENTERPRISE_DATA_AND_INTEGRATION.md) | 2 |
+| da2 | [ENTERPRISE_DATA_AND_INTEGRATION.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/ENTERPRISE_DATA_AND_INTEGRATION.md) | 2 |
+| da3 | [ENTERPRISE_DATA_AND_INTEGRATION.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/ENTERPRISE_DATA_AND_INTEGRATION.md) | 2 |
+| da4 | [APPLIED_AI_IN_ENTERPRISE.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/APPLIED_AI_IN_ENTERPRISE.md) | 2 |
+| da5 | [APPLIED_AI_IN_ENTERPRISE.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/APPLIED_AI_IN_ENTERPRISE.md) | 3 |
+| se1 | [AIRGAP_SECURITY_AND_NETWORKING.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/AIRGAP_SECURITY_AND_NETWORKING.md) | 2 |
+| se2 | [AIRGAP_SECURITY_AND_NETWORKING.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/AIRGAP_SECURITY_AND_NETWORKING.md) | 1 |
+| se3 | [AIRGAP_SECURITY_AND_NETWORKING.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/AIRGAP_SECURITY_AND_NETWORKING.md) | 2 |
+| se4 | [CLOUD_DEPLOYMENT_AND_OPERATIONS.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/CLOUD_DEPLOYMENT_AND_OPERATIONS.md) | 2 |
+| se5 | [CLOUD_DEPLOYMENT_AND_OPERATIONS.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/CLOUD_DEPLOYMENT_AND_OPERATIONS.md) | 3 |
+| de1 | [DECOMPOSITION_PLAYBOOK.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/DECOMPOSITION_PLAYBOOK.md) | 2 |
+| de2 | [DECOMPOSITION_PLAYBOOK.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/DECOMPOSITION_PLAYBOOK.md) | 3 |
+| de3 | [DECOMPOSITION_PLAYBOOK.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/DECOMPOSITION_PLAYBOOK.md) | 3 |
+| de4 | [DECOMPOSITION_PLAYBOOK.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/DECOMPOSITION_PLAYBOOK.md) | 1 |
+| de5 | [DECOMPOSITION_PLAYBOOK.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/DECOMPOSITION_PLAYBOOK.md) | 1 |
+| cl1 | [CLIENT_DIPLOMACY_AND_SURVIVAL.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/CLIENT_DIPLOMACY_AND_SURVIVAL.md) | 2 |
+| cl2 | [CLIENT_DIPLOMACY_AND_SURVIVAL.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/CLIENT_DIPLOMACY_AND_SURVIVAL.md) | 1 |
+| cl3 | [CLIENT_DIPLOMACY_AND_SURVIVAL.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/CLIENT_DIPLOMACY_AND_SURVIVAL.md) | 1 |
+| cl4 | [BUSINESS_ACUMEN_AND_DOMAINS.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/BUSINESS_ACUMEN_AND_DOMAINS.md) | 2 |
+| cl5 | [BUSINESS_ACUMEN_AND_DOMAINS.md](https://github.com/ankit-parekh-io/fde-nexus/blob/d0aeea956cd8b1723087bf6bee54b48ad2898f85/docs/guides/BUSINESS_ACUMEN_AND_DOMAINS.md) | 2 |
 
 ## Acceptance
 

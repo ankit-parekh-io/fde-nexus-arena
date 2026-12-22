@@ -19,8 +19,8 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          repository: AnkitParekh007/fde-nexus
-          ref: 3eb9c1983df520e214ed17fd492965466ed05623
+          repository: ankit-parekh-io/fde-nexus
+          ref: 6d74a3e5508db361532c44e51a5a40731dd39590
           path: learning
           persist-credentials: false
       - uses: actions/setup-node@v4

@@ -4,11 +4,11 @@ Status: L2 closed for the exact tested application revision; L3.0 evidence/proto
 
 ## 1. Immutable evidence and scope
 
-- Tested commit: `b3d3457539fa56ab9eeb780dc5aa572b0459e6f7`; tree: `0484c0aa7a612360f69c29920c2afbf57a534da0`. PR [#14](https://github.com/AnkitParekh007/fde-nexus-arena/pull/14) merged.
+- Tested commit: `b3d3457539fa56ab9eeb780dc5aa572b0459e6f7`; tree: `0484c0aa7a612360f69c29920c2afbf57a534da0`. PR [#14](https://github.com/ankit-parekh-io/fde-nexus-arena/pull/14) merged.
 - Owner-supplied full matrix: [run 96517d27-7f77-4b74-b520-a5977b4f1199](evidence/l2/96517d27-7f77-4b74-b520-a5977b4f1199.json), completed 2026-12-14 02:05:14.105 UTC. Source is the owner's pasted JSON, not a new execution by the reviewer. Archived JSON is extracted from its Markdown fence with a single terminal newline. SHA-256 of archived JSON: `a0dfc0a9fe6960ed076e76dcd8454e2b0d6da77112dbd6e5eed45cb85becbe0f`.
 - Build manifest SHA-256: `cd198546fe5190b65776b9a7e1add4d8edfb409028753f9d088ed6ffe3113534` (recomputed from compact JSON of ordered file entries); initial/final commit, tree and fingerprint match. The local runner verified artifact bytes; the reviewer did not retrieve those original bytes. This is local integrity evidence, not a signed third-party attestation.
 - Lockfile SHA-256 reported: `b8fa9200ca1fbb262c7afc43cdf752c4efb0aef6a6a80bddd7de1cccb6cd0a41`.
-- Existing [merged-main CI 49195404085](https://github.com/AnkitParekh007/fde-nexus-arena/actions/runs/49195404085) independently confirmed successful: 29/29 unit tests, curriculum consistency, typecheck/build and Chromium smoke, zero npm-reported vulnerabilities at that run. [PR CI 49195365026](https://github.com/AnkitParekh007/fde-nexus-arena/actions/runs/49195365026) also successful.
+- Existing [merged-main CI 49195404085](https://github.com/ankit-parekh-io/fde-nexus-arena/actions/runs/49195404085) independently confirmed successful: 29/29 unit tests, curriculum consistency, typecheck/build and Chromium smoke, zero npm-reported vulnerabilities at that run. [PR CI 49195365026](https://github.com/ankit-parekh-io/fde-nexus-arena/actions/runs/49195365026) also successful.
 - Environment recorded by owner: darwin/arm64, Node 24.15.0, Playwright 1.58.2, axe-core 4.10.3. Chromium 145.0.7632.6, Firefox 146.0.1, WebKit 26.0. Exact OS version, available memory, thermals and hardware acceleration configuration were not captured by the report.
 - Earlier report `3e920cb7-f16e-4c1b-b424-13c094262477` on `338f9b3` was 12/16. Four failures are superseded by this 16/16 run; historical results are not rewritten.
 

@@ -1,7 +1,7 @@
 // Builds src/content/content-pack.json from the learning repo.
 //   node scripts/build-content.ts          write the pack
 //   node scripts/build-content.ts --check  fail if the committed pack is out of date
-// Learning repo location: FDE_LEARNING_DIR, or a sibling folder named forward-deployed-engerring-learning.
+// Learning repo location: FDE_LEARNING_DIR, or a sibling folder named fde-nexus.
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
@@ -10,7 +10,7 @@ import { buildPack } from "../src/content/adapters/index.ts";
 import { ContentPack } from "../src/content/schema.ts";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const learningDir = resolve(process.env.FDE_LEARNING_DIR ?? resolve(root, "..", "forward-deployed-engerring-learning"));
+const learningDir = resolve(process.env.FDE_LEARNING_DIR ?? resolve(root, "..", "fde-nexus"));
 const outFile = resolve(root, "src/content/content-pack.json");
 const check = process.argv.includes("--check");
 
@@ -37,7 +37,7 @@ const draft = buildPack({
   meterStart: core.SIM_START,
   lessons: foundations.orientationLessons,
   simulations: simulations.simulations
-}, { repo: "AnkitParekh007/forward-deployed-engerring-learning", commit });
+}, { repo: "ankit-parekh-io/fde-nexus", commit });
 
 const parsed = ContentPack.safeParse(draft);
 if (!parsed.success) {

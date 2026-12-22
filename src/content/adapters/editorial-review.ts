@@ -151,7 +151,7 @@ const REVIEW: Readonly<Record<string,Entry>> = {
           "type": "callout",
           "tone": "blue",
           "title": "Where to learn each one",
-          "text": "Open the Library in the companion FDE Nexus site (https://ankitparekh007.github.io/fde-nexus/) for resources by topic and level. Arena is the practice game, not the full Library."
+          "text": "Open the Library in the companion FDE Nexus site (https://ankit-parekh-io.github.io/fde-nexus/) for resources by topic and level. Arena is the practice game, not the full Library."
         }
       },
       "4": {
@@ -198,7 +198,7 @@ const REVIEW: Readonly<Record<string,Entry>> = {
           "type": "callout",
           "tone": "blue",
           "title": "Where the full plan lives",
-          "text": "The companion FDE Nexus Library (https://ankitparekh007.github.io/fde-nexus/) contains the Start here guide and foundational resources. The schedule above is illustrative; progress by demonstrated skills rather than elapsed months."
+          "text": "The companion FDE Nexus Library (https://ankit-parekh-io.github.io/fde-nexus/) contains the Start here guide and foundational resources. The schedule above is illustrative; progress by demonstrated skills rather than elapsed months."
         }
       },
       "5": {
@@ -241,7 +241,7 @@ const REVIEW: Readonly<Record<string,Entry>> = {
         },
         "after": {
           "type": "p",
-          "text": "Practice these conversations in the companion FDE Nexus Field simulator and Story bank (https://ankitparekh007.github.io/fde-nexus/). These are separate learning-site resources, not Arena screens."
+          "text": "Practice these conversations in the companion FDE Nexus Field simulator and Story bank (https://ankit-parekh-io.github.io/fde-nexus/). These are separate learning-site resources, not Arena screens."
         }
       }
     }

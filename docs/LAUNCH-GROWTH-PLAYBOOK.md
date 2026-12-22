@@ -60,7 +60,7 @@ LinkedIn:
 > No account required. Progress stays in your browser. I would love feedback from engineers working in the field: which scenario should Dex teach next?
 >
 > Play: [verified public demo URL]
-> Code: https://github.com/AnkitParekh007/fde-nexus-arena
+> Code: https://github.com/ankit-parekh-io/fde-nexus-arena
 
 X:
 > I turned the FDE learning roadmap into a browser game. 37 levels, 66 checks, 6 zones, 1 robot tutor. From Recruit to Field CTO. What customer-facing engineering skill should be the next challenge?

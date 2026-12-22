@@ -22,7 +22,7 @@ After approval, configure main protection/required CI and private vulnerability 
 
 Approve a separate deployment change after these settings and the final main candidate pass. Proposed manual workflow: verify reviewed main SHA and exact candidate fingerprint, transfer only the verified site artifact to actions/upload-pages-artifact, then actions/deploy-pages in a separate github-pages environment job with pages:write and id-token:write only there. Never deploy the repository root, docs/evidence, or private reports. No automatic deployment on push. Verify artifact bytes before upload; retain verified site and manifest offline for rollback. Artifact expiry is not a durable release archive.
 
-Target URL (unverified, not live): https://ankitparekh007.github.io/fde-nexus-arena/ . Do not add it as a live demo until actual HTTPS deployment and verification.
+Target URL (unverified, not live): https://ankit-parekh-io.github.io/fde-nexus-arena/ . Do not add it as a live demo until actual HTTPS deployment and verification.
 
 ## L6.5/L6.6 — live verification and rollback
 

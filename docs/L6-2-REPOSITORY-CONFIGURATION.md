@@ -22,11 +22,11 @@ The desired rule requires the actual CI job context `check`, up-to-date PRs, res
 
 ## Settings requiring owner UI
 
-- [General](https://github.com/AnkitParekh007/fde-nexus-arena/settings): review description/topics and retain private visibility.
-- [Branches](https://github.com/AnkitParekh007/fde-nexus-arena/settings/branches): verify main rules or record plan limitation.
-- [Actions](https://github.com/AnkitParekh007/fde-nexus-arena/settings/actions): inspect default workflow token permissions; use read-only, no PR creation/approval by Actions; do not change organization-wide settings. Existing workflows already use explicit read-only permissions.
-- [Security](https://github.com/AnkitParekh007/fde-nexus-arena/settings/security_analysis): review dependency alerts, private vulnerability reporting and available free security features. Enable private vulnerability reporting when supported; do not enable paid advanced security features. Do not infer status from missing API fields.
-- [Pages](https://github.com/AnkitParekh007/fde-nexus-arena/settings/pages): leave disabled. Public homepage, social preview and Pages environment remain L6.4/L6.5 tasks after explicit authorization.
+- [General](https://github.com/ankit-parekh-io/fde-nexus-arena/settings): review description/topics and retain private visibility.
+- [Branches](https://github.com/ankit-parekh-io/fde-nexus-arena/settings/branches): verify main rules or record plan limitation.
+- [Actions](https://github.com/ankit-parekh-io/fde-nexus-arena/settings/actions): inspect default workflow token permissions; use read-only, no PR creation/approval by Actions; do not change organization-wide settings. Existing workflows already use explicit read-only permissions.
+- [Security](https://github.com/ankit-parekh-io/fde-nexus-arena/settings/security_analysis): review dependency alerts, private vulnerability reporting and available free security features. Enable private vulnerability reporting when supported; do not enable paid advanced security features. Do not infer status from missing API fields.
+- [Pages](https://github.com/ankit-parekh-io/fde-nexus-arena/settings/pages): leave disabled. Public homepage, social preview and Pages environment remain L6.4/L6.5 tasks after explicit authorization.
 
 ## Remaining launch gates
 
@@ -34,8 +34,8 @@ MIT for original code approved and merged. Restored upstream attribution retaine
 
 L6.3 must run fresh on the final main revision (after this PR and any later changes):
 ```sh
-gh workflow run release-candidate.yml --repo AnkitParekh007/fde-nexus-arena --ref main
-gh run list --repo AnkitParekh007/fde-nexus-arena --workflow release-candidate.yml --limit 3
+gh workflow run release-candidate.yml --repo ankit-parekh-io/fde-nexus-arena --ref main
+gh run list --repo ankit-parekh-io/fde-nexus-arena --workflow release-candidate.yml --limit 3
 ```
 Or use Actions > Release candidate > Run workflow > main. Review full matrix, persistence, candidate fingerprint and artifacts before authorization. Recheck final publication audit on exact release source; no paid resources. Previous L6 candidate run 50014443752 passed its integrated browser step at last inspection; remaining steps not verified; it predates MIT changes.
 

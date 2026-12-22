@@ -39,7 +39,7 @@ _Last updated: 2026-12-13_
 ## Open items
 
 - **Pillar levels and the guides.** Pillar levels were written from the published guides (learning repo `8acf41d`). The owner's local learning repo has uncommitted guide edits; when those land, review the affected levels using each level's `source`.
-- **Repo rename.** GitHub reports the repo has moved to `AnkitParekh007/forward-deployed-engerring-arena`. Pushes to the old URL still redirect; update the remote and badge links when convenient.
+- **Repository.** Use `ankit-parekh-io/fde-nexus-arena` for remotes and badge links.
 
 ## Next step
 
@@ -87,7 +87,7 @@ L2.3 isolated evidence: 4/4 new native tests passed; exact helper/test/CSS blobs
 ## L2.4 — CLOSED (exact certified baseline)
 
 - Owner full matrix `96517d27-7f77-4b74-b520-a5977b4f1199` on `b3d3457539fa56ab9eeb780dc5aa572b0459e6f7`: 16/16 PASS, zero missing/failed/setup/gate issues, verified unchanged build fingerprint. [Archived evidence](../evidence/l2/96517d27-7f77-4b74-b520-a5977b4f1199.json).
-- PR #14 merged; [merged-main CI](https://github.com/AnkitParekh007/fde-nexus-arena/actions/runs/49195404085) passed 29 tests, content check, build and Chromium smoke. Earlier pending/not-certified statements above describe historical runs only.
+- PR #14 merged; [merged-main CI](https://github.com/ankit-parekh-io/fde-nexus-arena/actions/runs/49195404085) passed 29 tests, content check, build and Chromium smoke. Earlier pending/not-certified statements above describe historical runs only.
 - L2-D01/D02/D03/D05 closed in tested scope; D04 and remaining axe incomplete findings remain L3.1. No full WCAG or performance certification implied.
 
 ## L3.0 — Evidence and baseline protocol

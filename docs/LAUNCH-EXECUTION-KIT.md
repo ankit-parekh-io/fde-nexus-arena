@@ -38,7 +38,7 @@ Explore software engineering, data and AI, enterprise security, problem decompos
 If you work in forward deployment, I would love your feedback: which field-engineering concept should Dex teach next?
 
 Play: [insert verified public demo]
-Source: https://github.com/AnkitParekh007/fde-nexus-arena
+Source: https://github.com/ankit-parekh-io/fde-nexus-arena
 
 #ForwardDeployedEngineering #AIEngineering #DeveloperEducation #ThreeJS
 

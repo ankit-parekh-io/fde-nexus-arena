@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {plan} from "./configure-repository.mjs";
-const meta={full_name:"AnkitParekh007/fde-nexus-arena",default_branch:"main",private:true,has_pages:false,license:{spdx_id:"MIT"},topics:["existing-topic"]};
+const meta={full_name:"ankit-parekh-io/fde-nexus-arena",default_branch:"main",private:true,has_pages:false,license:{spdx_id:"MIT"},topics:["existing-topic"]};
 test("preserves existing topics and proposes solo maintainer protections",()=>{
   const p=plan(meta,{protected:false});assert.ok(p.topics.includes("existing-topic"));
   assert.equal(p.protection.required_pull_request_reviews.required_approving_review_count,0);

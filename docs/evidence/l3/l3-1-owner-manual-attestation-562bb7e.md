@@ -1,12 +1,12 @@
 # L3.1 — Owner manual accessibility attestation
 
-- Repository: `AnkitParekh007/fde-nexus-arena`
+- Repository: `ankit-parekh-io/fde-nexus-arena`
 - Owner-identified revision: `562bb7e`; independently verified merge and main: `562bb7ebb3f732e22ee4857b148e5f0f4c816ab1`
 - Tree: `a4be0eec4579c891078a6ee538b5790a234dafc4`
-- [PR #16](https://github.com/AnkitParekh007/fde-nexus-arena/pull/16) merged.
+- [PR #16](https://github.com/ankit-parekh-io/fde-nexus-arena/pull/16) merged.
 - Attestation received 2026-12-14; execution date/time not separately recorded.
 - Source: owner-submitted checklist; self-attestation, not independently witnessed or signed evidence.
-- Procedure: [L3-ACCESSIBILITY.md at tested revision](https://github.com/AnkitParekh007/fde-nexus-arena/blob/562bb7ebb3f732e22ee4857b148e5f0f4c816ab1/docs/L3-ACCESSIBILITY.md).
+- Procedure: [L3-ACCESSIBILITY.md at tested revision](https://github.com/ankit-parekh-io/fde-nexus-arena/blob/562bb7ebb3f732e22ee4857b148e5f0f4c816ab1/docs/L3-ACCESSIBILITY.md).
 
 ## Submitted results (verbatim)
 
@@ -32,7 +32,7 @@ Owner reported 5/5 manual checks passed; no failures reported. Individual subste
 ## Independent repository review
 
 - Verified exact merged revision and implementation tree.
-- [CI 49198052645](https://github.com/AnkitParekh007/fde-nexus-arena/actions/runs/49198052645) targets this revision. At initial review, dependency installation, content check, unit-test step, production build and Chromium installation succeeded; smoke step still in progress.
+- [CI 49198052645](https://github.com/ankit-parekh-io/fde-nexus-arena/actions/runs/49198052645) targets this revision. At initial review, dependency installation, content check, unit-test step, production build and Chromium installation succeeded; smoke step still in progress.
 - Owner previously reported 16/16 browser scenarios passed for L3.1. No matching full JSON located in available conversation files or CI artifacts. Run ID, fresh-build provenance, per-engine keyboard cycles, expanded axe scans, incomplete findings and control measurements cannot independently be checked.
 - [Historical L2 PASS](../l2/96517d27-7f77-4b74-b520-a5977b4f1199.json) applies to b3d3457 only.
 
