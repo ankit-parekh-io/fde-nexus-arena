@@ -8,7 +8,7 @@ Learn the skills of a Forward Deployed Engineer on a 3D tech campus with Dex, yo
 
 **37 levels · 66 knowledge checks · 6 campus zones · 5 ranks**
 
-[Explore the curriculum](#-the-campus) · [Run locally](#-quick-start) · [Project status](docs/status/LEAN-CHECKPOINT.md)
+[Play FDE Nexus Arena](https://fde-nexus-arena.ankit-parekh.dev/) · [Explore the curriculum](#-the-campus) · [Run locally](#-quick-start) · [Project status](docs/status/LEAN-CHECKPOINT.md)
 
 [![CI](https://github.com/ankit-parekh-io/fde-nexus-arena/actions/workflows/ci.yml/badge.svg)](https://github.com/ankit-parekh-io/fde-nexus-arena/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
@@ -20,7 +20,7 @@ Learn the skills of a Forward Deployed Engineer on a 3D tech campus with Dex, yo
 
 </div>
 
-FDE Nexus Arena turns the [FDE Nexus learning guide](https://ankit-parekh-io.github.io/fde-nexus/) into a browser game. Every building on the campus is a section of the guide. Every level is a lesson that **Dex**, your tutor, teaches step by step in chat, with quick checks along the way. Clear a level to unlock the next, earn stars and XP, and climb from Recruit to Field CTO.
+FDE Nexus Arena turns the [FDE Nexus learning guide](https://fde-nexus.ankit-parekh.dev/) into a browser game. Every building on the campus is a section of the guide. Every level is a lesson that **Dex**, your tutor, teaches step by step in chat, with quick checks along the way. Clear a level to unlock the next, earn stars and XP, and climb from Recruit to Field CTO.
 
 **Who is it for?** Software engineers exploring forward deployment, applied AI engineers, solutions engineers and learners who want to practice the technical and customer-facing skills of the role. It is a learning tool, not an employer-endorsed interview simulator or a professional certification.
 

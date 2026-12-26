@@ -1,0 +1,17 @@
+{
+  "name": "fde-nexus-arena",
+  "compatibility_date": "2026-12-10",
+  "workers_dev": true,
+  "build": {
+    "command": "npm run build"
+  },
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    {
+      "pattern": "fde-nexus-arena.ankit-parekh.dev",
+      "custom_domain": true
+    }
+  ]
+}
